@@ -1,0 +1,226 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" modified="2026-11-28T13:38:00.000Z" agent="Draw.io Network Topology Generator" version="24.7.0" type="device">
+  <diagram id="topologi-smk-pasundan" name="Topologi 5-Router Zero-Cost">
+    <mxGraphModel dx="1600" dy="1140" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1140" math="0" shadow="0" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="frame" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#94A3B8;strokeWidth=1.2;" vertex="1" parent="1">
+          <mxGeometry x="20" y="20" width="1560" height="1100" as="geometry" />
+        </mxCell>
+        <mxCell id="title_left" value="&lt;b style='font-size:16px;color:#0F172A;'&gt;TOPOLOGI DISTRIBUSI JARINGAN 5-ROUTER (ZERO-COST ARCHITECTURE)&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:11.5px;color:#475569;'&gt;SMK Informatika Pasundan — Optimalisasi Infrastruktur &amp;amp; Jalur Prioritas Ujian CBT TKA (84 PC)&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#94A3B8;strokeWidth=1;align=left;verticalAlign=middle;spacingLeft=16;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="20" y="20" width="1130" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="title_right" value="&lt;b&gt;ISP Uplink:&lt;/b&gt; Fibernet 100 Mbps Dedicated&lt;br/&gt;&lt;b&gt;Perangkat:&lt;/b&gt; 5x MikroTik hAP lite (RB941-2nD)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#94A3B8;strokeWidth=1;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Arial;fontSize=11.5;fontColor=#334155;" vertex="1" parent="1">
+          <mxGeometry x="1150" y="20" width="430" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="cloud" value="&lt;b&gt;Internet ISP&lt;/b&gt;&lt;br/&gt;Fibernet 100 Mbps&lt;br/&gt;(Dedicated Link)" style="sketch=0;verticalLabelPosition=bottom;html=1;verticalAlign=top;aspect=fixed;align=center;pointerEvents=1;fontFamily=Arial;fontSize=11;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;spacingTop=4;points=[[0.5,0,0],[1,0.5,0],[0.5,1,0],[0,0.5,0]];shape=mxgraph.cisco19.cloud;fillColor=#186180;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="70" y="130" width="84" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="modem" value="&lt;b&gt;Modem ISP (ONT)&lt;/b&gt;&lt;br/&gt;192.168.1.1 / IP Publik&lt;br/&gt;&lt;span style='color:#475569;font-size:10px;'&gt;Port 2 → WAN R1&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#F8FAFC;strokeColor=#005073;strokeWidth=1.5;fontFamily=Arial;fontSize=11;fontColor=#0F172A;" vertex="1" parent="1">
+          <mxGeometry x="280" y="122" width="175" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="r1" value="&lt;b&gt;R1-CORE-ROUTER&lt;/b&gt;&lt;br/&gt;WAN ether1: DHCP/Static ISP&lt;br/&gt;&lt;b&gt;LAN ether2: 10.10.10.1/24&lt;/b&gt;&lt;br/&gt;MGMT ether3: 192.168.88.1/24&lt;br/&gt;&lt;span style='color:#475569;font-size:10px;'&gt;NAT Pusat • Queue Tree • Dual-Mode&lt;/span&gt;" style="sketch=0;verticalLabelPosition=bottom;html=1;verticalAlign=top;aspect=fixed;align=center;pointerEvents=1;fontFamily=Arial;fontSize=11;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;spacingTop=4;points=[[0.5,0,0],[1,0.5,0],[0.5,1,0],[0,0.5,0]];shape=mxgraph.cisco19.rect;prIcon=router;fillColor=#FAFAFA;strokeColor=#005073;perimeter=ellipsePerimeter;" vertex="1" parent="1">
+          <mxGeometry x="660" y="124" width="58" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="core_sw" value="&lt;b&gt;GIGABIT CORE SWITCH&lt;/b&gt;&lt;br/&gt;TP-Link 16/24-Port Gigabit&lt;br/&gt;&lt;b&gt;Backbone: 10.10.10.0/24&lt;/b&gt;&lt;br/&gt;&lt;span style='color:#475569;font-size:10px;'&gt;Uplink Port 23 • Distribusi Port 1–9&lt;/span&gt;" style="sketch=0;verticalLabelPosition=middle;labelPosition=right;html=1;verticalAlign=middle;align=left;aspect=fixed;pointerEvents=1;fontFamily=Arial;fontSize=11;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;spacingLeft=10;points=[[0.5,0,0],[1,0.5,0],[0.5,1,0],[0,0.5,0]];shape=mxgraph.cisco19.rect;prIcon=l2_switch;fillColor=#FAFAFA;strokeColor=#005073;" vertex="1" parent="1">
+          <mxGeometry x="1180" y="126" width="62" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="e_cloud_modem" value="Fiber Optic" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.6;endArrow=classic;endFill=1;fontFamily=Arial;fontSize=10.5;fontStyle=1;fontColor=#334155;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="cloud" target="modem">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_modem_r1" value="ether1 (WAN)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.6;endArrow=classic;endFill=1;fontFamily=Arial;fontSize=10.5;fontStyle=1;fontColor=#334155;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="modem" target="r1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_r1_sw" value="ether2 → Port 23 (10.10.10.1/24)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.6;endArrow=classic;endFill=1;fontFamily=Arial;fontSize=10.5;fontStyle=1;fontColor=#334155;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="r1" target="core_sw">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="z_guru" value="ZONA RUANG GURU  &lt;span style='font-weight:normal;color:#475569;'&gt;(Beban Tinggi • DHCP Pool: 10.10.10.100–.200)&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#64748B;strokeWidth=1.2;dashed=1;dashPattern=6 4;verticalAlign=top;align=left;spacingLeft=10;spacingTop=6;fontFamily=Arial;fontSize=12;fontStyle=1;fontColor=#0F172A;" vertex="1" parent="1">
+          <mxGeometry x="40" y="320" width="880" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="z_admin" value="ZONA ADMINISTRASI &amp;amp; SISWA  &lt;span style='font-weight:normal;color:#475569;'&gt;(Subnet: 10.10.10.0/24)&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#64748B;strokeWidth=1.2;dashed=1;dashPattern=6 4;verticalAlign=top;align=left;spacingLeft=10;spacingTop=6;fontFamily=Arial;fontSize=12;fontStyle=1;fontColor=#0F172A;" vertex="1" parent="1">
+          <mxGeometry x="980" y="320" width="580" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="ap1" value="&lt;b&gt;AP Tenda 1&lt;/b&gt;&lt;br/&gt;10.10.10.11/24&lt;br/&gt;Channel 1 (Bridge)" style="sketch=0;verticalLabelPosition=bottom;html=1;verticalAlign=top;aspect=fixed;align=center;pointerEvents=1;fontFamily=Arial;fontSize=11;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;spacingTop=4;points=[[0.5,0,0],[1,0.5,0],[0.5,1,0],[0,0.5,0]];shape=mxgraph.cisco19.wireless_access_point2;fillColor=#FAFAFA;strokeColor=#005073;" vertex="1" parent="1">
+          <mxGeometry x="160" y="402" width="52" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="ap2" value="&lt;b&gt;AP Tenda 2&lt;/b&gt;&lt;br/&gt;10.10.10.12/24&lt;br/&gt;Channel 6 (Bridge)" style="sketch=0;verticalLabelPosition=bottom;html=1;verticalAlign=top;aspect=fixed;align=center;pointerEvents=1;fontFamily=Arial;fontSize=11;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;spacingTop=4;points=[[0.5,0,0],[1,0.5,0],[0.5,1,0],[0,0.5,0]];shape=mxgraph.cisco19.wireless_access_point2;fillColor=#FAFAFA;strokeColor=#005073;" vertex="1" parent="1">
+          <mxGeometry x="454" y="402" width="52" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="ap3" value="&lt;b&gt;AP Tenda 3&lt;/b&gt;&lt;br/&gt;10.10.10.13/24&lt;br/&gt;Channel 11 (Bridge)" style="sketch=0;verticalLabelPosition=bottom;html=1;verticalAlign=top;aspect=fixed;align=center;pointerEvents=1;fontFamily=Arial;fontSize=11;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;spacingTop=4;points=[[0.5,0,0],[1,0.5,0],[0.5,1,0],[0,0.5,0]];shape=mxgraph.cisco19.wireless_access_point2;fillColor=#FAFAFA;strokeColor=#005073;" vertex="1" parent="1">
+          <mxGeometry x="748" y="402" width="52" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="ap_gr" value="&lt;b&gt;AP Ruang GR / TU&lt;/b&gt;&lt;br/&gt;10.10.10.14/24&lt;br/&gt;Kepsek / Admin" style="sketch=0;verticalLabelPosition=bottom;html=1;verticalAlign=top;aspect=fixed;align=center;pointerEvents=1;fontFamily=Arial;fontSize=11;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;spacingTop=4;points=[[0.5,0,0],[1,0.5,0],[0.5,1,0],[0,0.5,0]];shape=mxgraph.cisco19.wireless_access_point2;fillColor=#FAFAFA;strokeColor=#005073;" vertex="1" parent="1">
+          <mxGeometry x="1104" y="402" width="52" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="ap_lt2" value="&lt;b&gt;AP Lantai 2&lt;/b&gt;&lt;br/&gt;10.10.10.15/24&lt;br/&gt;Selasar Siswa BYOD" style="sketch=0;verticalLabelPosition=bottom;html=1;verticalAlign=top;aspect=fixed;align=center;pointerEvents=1;fontFamily=Arial;fontSize=11;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;spacingTop=4;points=[[0.5,0,0],[1,0.5,0],[0.5,1,0],[0,0.5,0]];shape=mxgraph.cisco19.wireless_access_point2;fillColor=#FAFAFA;strokeColor=#005073;" vertex="1" parent="1">
+          <mxGeometry x="1384" y="402" width="52" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="z_tka" value="ZONA PRIORITAS (VIP) — LAB UJIAN TKA / CBT ONLINE  &lt;span style='font-weight:normal;color:#475569;'&gt;(Dedicated Gateway • 84 PC)&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#B91C1C;strokeWidth=1.5;dashed=1;dashPattern=6 4;verticalAlign=top;align=left;spacingLeft=10;spacingTop=6;fontFamily=Arial;fontSize=12;fontStyle=1;fontColor=#991B1B;" vertex="1" parent="1">
+          <mxGeometry x="40" y="600" width="740" height="420" as="geometry" />
+        </mxCell>
+        <mxCell id="z_bengkel" value="ZONA BENGKEL JURUSAN  &lt;span style='font-weight:normal;color:#475569;'&gt;(Pemisahan Beban Praktik • 3 Router Idle)&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#64748B;strokeWidth=1.2;dashed=1;dashPattern=6 4;verticalAlign=top;align=left;spacingLeft=10;spacingTop=6;fontFamily=Arial;fontSize=12;fontStyle=1;fontColor=#0F172A;" vertex="1" parent="1">
+          <mxGeometry x="820" y="600" width="740" height="420" as="geometry" />
+        </mxCell>
+        <mxCell id="r2" value="&lt;b&gt;R2-TKA-GATEWAY (MikroTik hAP lite)&lt;/b&gt;&lt;br/&gt;WAN ether1: 10.10.10.2/24 | ether2 TJKT: 192.168.20.1/24&lt;br/&gt;ether3 MP: 192.168.21.1/24 | ether4 Proktor: 192.168.22.1/24" style="sketch=0;verticalLabelPosition=middle;labelPosition=right;html=1;verticalAlign=middle;align=left;aspect=fixed;pointerEvents=1;fontFamily=Arial;fontSize=11;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;spacingLeft=10;points=[[0.5,0,0],[1,0.5,0],[0.5,1,0],[0,0.5,0]];shape=mxgraph.cisco19.rect;prIcon=router;fillColor=#FEF2F2;strokeColor=#991B1B;perimeter=ellipsePerimeter;fontColor=#7F1D1D;" vertex="1" parent="1">
+          <mxGeometry x="381" y="650" width="58" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="sw_tka" value="&lt;b&gt;Switch Utama Gigabit Lab TKA&lt;/b&gt;&lt;br/&gt;Cascade Switch 16-Port Gigabit" style="sketch=0;verticalLabelPosition=middle;labelPosition=right;html=1;verticalAlign=middle;align=left;aspect=fixed;pointerEvents=1;fontFamily=Arial;fontSize=11;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;spacingLeft=10;points=[[0.5,0,0],[1,0.5,0],[0.5,1,0],[0,0.5,0]];shape=mxgraph.cisco19.rect;prIcon=l2_switch;fillColor=#FAFAFA;strokeColor=#005073;" vertex="1" parent="1">
+          <mxGeometry x="379" y="790" width="62" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="pc_tjkt" value="&lt;b&gt;42 PC Lab TJKT&lt;/b&gt;&lt;br/&gt;192.168.20.10–.60&lt;br/&gt;PCQ 2M/1M • Lease 3d" style="sketch=0;verticalLabelPosition=bottom;html=1;verticalAlign=top;aspect=fixed;align=center;pointerEvents=1;fontFamily=Arial;fontSize=11;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;spacingTop=4;points=[[0.5,0,0],[1,0.5,0],[0.5,1,0],[0,0.5,0]];shape=mxgraph.cisco19.workstation2;fillColor=#FAFAFA;strokeColor=#005073;" vertex="1" parent="1">
+          <mxGeometry x="145" y="916" width="54" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="pc_mp" value="&lt;b&gt;40 PC Lab MP&lt;/b&gt;&lt;br/&gt;192.168.21.10–.60&lt;br/&gt;PCQ 2M/1M • Lease 3d" style="sketch=0;verticalLabelPosition=bottom;html=1;verticalAlign=top;aspect=fixed;align=center;pointerEvents=1;fontFamily=Arial;fontSize=11;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;spacingTop=4;points=[[0.5,0,0],[1,0.5,0],[0.5,1,0],[0,0.5,0]];shape=mxgraph.cisco19.workstation2;fillColor=#FAFAFA;strokeColor=#005073;" vertex="1" parent="1">
+          <mxGeometry x="383" y="916" width="54" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="srv_proktor" value="&lt;b&gt;Server Proktor&lt;/b&gt;&lt;br/&gt;192.168.22.10–.20&lt;br/&gt;Priority 1 • CIR 10M" style="sketch=0;verticalLabelPosition=bottom;html=1;verticalAlign=top;aspect=fixed;align=center;pointerEvents=1;fontFamily=Arial;fontSize=11;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;spacingTop=4;points=[[0.5,0,0],[1,0.5,0],[0.5,1,0],[0,0.5,0]];shape=mxgraph.cisco19.server2;fillColor=#FEF2F2;strokeColor=#991B1B;fontColor=#7F1D1D;" vertex="1" parent="1">
+          <mxGeometry x="634" y="910" width="32" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="r3" value="&lt;b&gt;R3-BENGKEL-TKJ&lt;/b&gt;&lt;br/&gt;WAN: 10.10.10.3/24&lt;br/&gt;LAN: 192.168.30.1/24&lt;br/&gt;Limit: 15M" style="sketch=0;verticalLabelPosition=middle;labelPosition=right;html=1;verticalAlign=middle;align=left;aspect=fixed;pointerEvents=1;fontFamily=Arial;fontSize=11;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;spacingLeft=10;points=[[0.5,0,0],[1,0.5,0],[0.5,1,0],[0,0.5,0]];shape=mxgraph.cisco19.rect;prIcon=router;fillColor=#FAFAFA;strokeColor=#005073;perimeter=ellipsePerimeter;" vertex="1" parent="1">
+          <mxGeometry x="848" y="700" width="52" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="r4" value="&lt;b&gt;R4-BENGKEL-TBSM&lt;/b&gt;&lt;br/&gt;WAN: 10.10.10.4/24&lt;br/&gt;LAN: 192.168.40.1/24&lt;br/&gt;Limit: 10M" style="sketch=0;verticalLabelPosition=middle;labelPosition=right;html=1;verticalAlign=middle;align=left;aspect=fixed;pointerEvents=1;fontFamily=Arial;fontSize=11;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;spacingLeft=10;points=[[0.5,0,0],[1,0.5,0],[0.5,1,0],[0,0.5,0]];shape=mxgraph.cisco19.rect;prIcon=router;fillColor=#FAFAFA;strokeColor=#005073;perimeter=ellipsePerimeter;" vertex="1" parent="1">
+          <mxGeometry x="1088" y="700" width="52" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="r5" value="&lt;b&gt;R5-BENGKEL-MP&lt;/b&gt;&lt;br/&gt;WAN: 10.10.10.5/24&lt;br/&gt;LAN: 192.168.50.1/24&lt;br/&gt;Limit: 15M" style="sketch=0;verticalLabelPosition=middle;labelPosition=right;html=1;verticalAlign=middle;align=left;aspect=fixed;pointerEvents=1;fontFamily=Arial;fontSize=11;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;spacingLeft=10;points=[[0.5,0,0],[1,0.5,0],[0.5,1,0],[0,0.5,0]];shape=mxgraph.cisco19.rect;prIcon=router;fillColor=#FAFAFA;strokeColor=#005073;perimeter=ellipsePerimeter;" vertex="1" parent="1">
+          <mxGeometry x="1328" y="700" width="52" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="sw_tkj" value="&lt;b&gt;Switch Lab TKJ&lt;/b&gt;&lt;br/&gt;192.168.30.10–.50" style="sketch=0;verticalLabelPosition=bottom;html=1;verticalAlign=top;aspect=fixed;align=center;pointerEvents=1;fontFamily=Arial;fontSize=11;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;spacingTop=4;points=[[0.5,0,0],[1,0.5,0],[0.5,1,0],[0,0.5,0]];shape=mxgraph.cisco19.rect;prIcon=l2_switch;fillColor=#FAFAFA;strokeColor=#005073;" vertex="1" parent="1">
+          <mxGeometry x="844" y="886" width="60" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="sw_tbsm" value="&lt;b&gt;Switch Lab TBSM&lt;/b&gt;&lt;br/&gt;192.168.40.10–.50" style="sketch=0;verticalLabelPosition=bottom;html=1;verticalAlign=top;aspect=fixed;align=center;pointerEvents=1;fontFamily=Arial;fontSize=11;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;spacingTop=4;points=[[0.5,0,0],[1,0.5,0],[0.5,1,0],[0,0.5,0]];shape=mxgraph.cisco19.rect;prIcon=l2_switch;fillColor=#FAFAFA;strokeColor=#005073;" vertex="1" parent="1">
+          <mxGeometry x="1084" y="886" width="60" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="sw_mp" value="&lt;b&gt;Switch Lab MP&lt;/b&gt;&lt;br/&gt;192.168.50.10–.50" style="sketch=0;verticalLabelPosition=bottom;html=1;verticalAlign=top;aspect=fixed;align=center;pointerEvents=1;fontFamily=Arial;fontSize=11;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;spacingTop=4;points=[[0.5,0,0],[1,0.5,0],[0.5,1,0],[0,0.5,0]];shape=mxgraph.cisco19.rect;prIcon=l2_switch;fillColor=#FAFAFA;strokeColor=#005073;" vertex="1" parent="1">
+          <mxGeometry x="1324" y="886" width="60" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="e_sw_ap1" value="Kabel 1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.6;endArrow=classic;endFill=1;fontFamily=Arial;fontSize=10.5;fontStyle=1;fontColor=#334155;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="core_sw" target="ap1">
+          <mxGeometry relative="1" as="geometry" x="0.92">
+            <Array as="points">
+              <mxPoint x="1211" y="276" />
+              <mxPoint x="480" y="276" />
+              <mxPoint x="480" y="362" />
+              <mxPoint x="186" y="362" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_sw_ap2" value="Kabel 2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.6;endArrow=classic;endFill=1;fontFamily=Arial;fontSize=10.5;fontStyle=1;fontColor=#334155;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="core_sw" target="ap2">
+          <mxGeometry relative="1" as="geometry" x="0.9">
+            <Array as="points">
+              <mxPoint x="1211" y="276" />
+              <mxPoint x="480" y="276" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_sw_ap3" value="Kabel 3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.6;endArrow=classic;endFill=1;fontFamily=Arial;fontSize=10.5;fontStyle=1;fontColor=#334155;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="core_sw" target="ap3">
+          <mxGeometry relative="1" as="geometry" x="0.92">
+            <Array as="points">
+              <mxPoint x="1211" y="276" />
+              <mxPoint x="480" y="276" />
+              <mxPoint x="480" y="362" />
+              <mxPoint x="774" y="362" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_sw_apgr" value="Kabel 7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.6;endArrow=classic;endFill=1;fontFamily=Arial;fontSize=10.5;fontStyle=1;fontColor=#334155;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="core_sw" target="ap_gr">
+          <mxGeometry relative="1" as="geometry" x="0.8">
+            <Array as="points">
+              <mxPoint x="1211" y="362" />
+              <mxPoint x="1130" y="362" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_sw_aplt2" value="Kabel 8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.6;endArrow=classic;endFill=1;fontFamily=Arial;fontSize=10.5;fontStyle=1;fontColor=#334155;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="core_sw" target="ap_lt2">
+          <mxGeometry relative="1" as="geometry" x="0.85">
+            <Array as="points">
+              <mxPoint x="1211" y="362" />
+              <mxPoint x="1410" y="362" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_sw_r2" value="Kabel 9 VIP • 10.10.10.2 • CIR 75M (Prio 1)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#B91C1C;strokeWidth=2.2;endArrow=classic;endFill=1;fontFamily=Arial;fontSize=11;fontStyle=1;fontColor=#991B1B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="core_sw" target="r2">
+          <mxGeometry relative="1" as="geometry" x="0.45">
+            <Array as="points">
+              <mxPoint x="1211" y="276" />
+              <mxPoint x="950" y="276" />
+              <mxPoint x="950" y="566" />
+              <mxPoint x="410" y="566" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_sw_r3" value="Kabel 4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.6;endArrow=classic;endFill=1;fontFamily=Arial;fontSize=10.5;fontStyle=1;fontColor=#334155;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="core_sw" target="r3">
+          <mxGeometry relative="1" as="geometry" x="0.92">
+            <Array as="points">
+              <mxPoint x="1211" y="276" />
+              <mxPoint x="950" y="276" />
+              <mxPoint x="950" y="566" />
+              <mxPoint x="1114" y="566" />
+              <mxPoint x="1114" y="650" />
+              <mxPoint x="874" y="650" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_sw_r4" value="Kabel 5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.6;endArrow=classic;endFill=1;fontFamily=Arial;fontSize=10.5;fontStyle=1;fontColor=#334155;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="core_sw" target="r4">
+          <mxGeometry relative="1" as="geometry" x="0.9">
+            <Array as="points">
+              <mxPoint x="1211" y="276" />
+              <mxPoint x="950" y="276" />
+              <mxPoint x="950" y="566" />
+              <mxPoint x="1114" y="566" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_sw_r5" value="Kabel 6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.6;endArrow=classic;endFill=1;fontFamily=Arial;fontSize=10.5;fontStyle=1;fontColor=#334155;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="core_sw" target="r5">
+          <mxGeometry relative="1" as="geometry" x="0.92">
+            <Array as="points">
+              <mxPoint x="1211" y="276" />
+              <mxPoint x="950" y="276" />
+              <mxPoint x="950" y="566" />
+              <mxPoint x="1114" y="566" />
+              <mxPoint x="1114" y="650" />
+              <mxPoint x="1354" y="650" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_r2_swtka" value="Trunk / Uplink LAN" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#B91C1C;strokeWidth=2.2;endArrow=classic;endFill=1;fontFamily=Arial;fontSize=11;fontStyle=1;fontColor=#991B1B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="r2" target="sw_tka">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_swtka_tjkt" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.6;endArrow=classic;endFill=1;fontFamily=Arial;fontSize=10.5;fontStyle=1;fontColor=#334155;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="sw_tka" target="pc_tjkt">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="410" y="878" />
+              <mxPoint x="172" y="878" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_swtka_mp" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.6;endArrow=classic;endFill=1;fontFamily=Arial;fontSize=10.5;fontStyle=1;fontColor=#334155;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="sw_tka" target="pc_mp">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_swtka_srv" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#B91C1C;strokeWidth=2.2;endArrow=classic;endFill=1;fontFamily=Arial;fontSize=11;fontStyle=1;fontColor=#991B1B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="sw_tka" target="srv_proktor">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="410" y="878" />
+              <mxPoint x="650" y="878" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_r3_sw" value="ether2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.6;endArrow=classic;endFill=1;fontFamily=Arial;fontSize=10.5;fontStyle=1;fontColor=#334155;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="r3" target="sw_tkj">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_r4_sw" value="ether2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.6;endArrow=classic;endFill=1;fontFamily=Arial;fontSize=10.5;fontStyle=1;fontColor=#334155;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="r4" target="sw_tbsm">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_r5_sw" value="ether2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.6;endArrow=classic;endFill=1;fontFamily=Arial;fontSize=10.5;fontStyle=1;fontColor=#334155;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="r5" target="sw_mp">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="legend_box" value="&lt;b&gt;LEGENDA:&lt;/b&gt;  Garis Abu = Ethernet Standar  |  &lt;span style='color:#991B1B;'&gt;&lt;b&gt;Garis Merah = Jalur Prioritas VIP TKA&lt;/b&gt;&lt;/span&gt;  |  Kotak Putus-Putus = Segmentasi Zona  |  Ikon: Cisco 19 Standard" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#94A3B8;strokeWidth=1;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontColor=#334155;" vertex="1" parent="1">
+          <mxGeometry x="40" y="1040" width="740" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="qos_box" value="&lt;span style='color:#991B1B;'&gt;&lt;b&gt;Mode Ujian TKA (Script 1):&lt;/b&gt;&lt;/span&gt; VIP TKA 75–90 Mbps (Prio 1) | Ruang Guru 10–30 Mbps | Bengkel 5–15 Mbps&lt;br/&gt;&lt;span style='color:#005073;'&gt;&lt;b&gt;Mode Harian (Script 2):&lt;/b&gt;&lt;/span&gt; Ruang Guru 50 Mbps | Bengkel 40 Mbps | Lab TKA 25 Mbps (PCQ Fairness)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#94A3B8;strokeWidth=1;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontColor=#334155;" vertex="1" parent="1">
+          <mxGeometry x="820" y="1040" width="740" height="62" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

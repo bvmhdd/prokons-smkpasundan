@@ -30,81 +30,99 @@ Daripada membeli router enterprise mahal, solusi terbaik adalah **memecah beban 
     <img src="assets/topologi_distribusi_zero_cost_hd.png" alt="Gambar 5: Topologi Distribusi Zero Cost" width="100%"/>
   </a>
   <br>
-  <em><b>Gambar 5:</b> Topologi Distribusi Zero-Cost SMK Informatika Pasundan (Klik gambar untuk resolusi 8K Ultra-HD • Tersedia format vektor <a href="assets/topologi_distribusi_zero_cost.svg"><b>SVG</b></a>)</em>
+  <em><b>Gambar 5:</b> Topologi Distribusi 5-Router Zero-Cost SMK Informatika Pasundan (Klik gambar untuk resolusi Ultra-HD • Format sumber: <a href="assets/topologi_distribusi_zero_cost.svg"><b>SVG</b></a> • <a href="assets/topologi_distribusi_zero_cost.drawio"><b>Draw.io</b></a>)</em>
 </p>
 
-### Diagram Detail Alur Logis Jaringan:
+<details>
+<summary><b>📐 Lihat Diagram Alur Logis (Versi Teks / Mermaid)</b></summary>
 
 ```mermaid
-flowchart TD
-    %% Internet & Core
-    CLOUD(("Cloud / Internet ISP"))
-    MODEM["Modem ISP Fibernet 100M<br/>(192.168.1.1 / IP Publik)"]
-    R1["R1-CORE-ROUTER<br/>(Otak Utama & NAT Pusat)<br/>WAN ether1: DHCP / Static<br/>LAN ether2: 10.10.10.1/24<br/>Simulator: 8.8.8.8/32"]
+%%{init: {
+  'theme': 'neutral',
+  'flowchart': {
+    'curve': 'linear',
+    'nodeSpacing': 28,
+    'rankSpacing': 55
+  }
+}}%%
 
-    CLOUD --> MODEM
-    MODEM -->|"Satu Kabel Utama (ether1)"| R1
+flowchart LR
+    CLOUD(["<b>Internet ISP</b><br/>Fibernet 100 Mbps Dedicated"])
+    MODEM["<b>Modem ISP (ONT)</b><br/>192.168.1.1 / IP Publik"]
+    R1["<b>R1-CORE-ROUTER</b><br/>MikroTik hAP lite (NAT & QoS)<br/>WAN ether1: DHCP/Static ISP<br/>LAN ether2: 10.10.10.1/24<br/>MGMT ether3: 192.168.88.1/24"]
+    CORE_SW["<b>GIGABIT CORE SWITCH</b><br/>TP-Link 16/24-Port<br/>Backbone: 10.10.10.0/24"]
 
-    %% Core Switch Terminal Pusat
-    CORE_SW["GIGABIT CORE SWITCH<br/>(Terminal Pusat 16/24 Port TP-Link)<br/>Subnet Backbone: 10.10.10.0/24"]
-    R1 -->|"Kabel Distribusi Backbone (10.10.10.1)"| CORE_SW
+    CLOUD -->|"Fiber Optic"| MODEM
+    MODEM -->|"ether1 (WAN)"| R1
+    R1 -->|"ether2 → Port 23"| CORE_SW
 
-    %% Zona Ruang Guru
-    subgraph ZRG["Zona Ruang Guru (Beban Tinggi) — DHCP: 10.10.10.100 - .200"]
-        AP1["AP Tenda 1<br/>IP: 10.10.10.11<br/>(Channel 1 - Bridge)"]
-        AP2["AP Tenda 2<br/>IP: 10.10.10.12<br/>(Channel 6 - Bridge)"]
-        AP3["AP Tenda 3<br/>IP: 10.10.10.13<br/>(Channel 11 - Bridge)"]
+    subgraph ZTKA["ZONA PRIORITAS (VIP) — LAB UJIAN TKA / CBT (84 PC)"]
+        direction LR
+        R2["<b>R2-TKA-GATEWAY</b><br/>WAN: 10.10.10.2/24<br/>ether2 TJKT: 192.168.20.1/24<br/>ether3 MP: 192.168.21.1/24<br/>ether4 Proktor: 192.168.22.1/24"]
+        SW_TKA["<b>Switch Gigabit Lab TKA</b><br/>Cascade 16-Port"]
+        PC_TJKT["<b>42 PC Lab TJKT</b><br/>192.168.20.10–.60<br/>PCQ 2M/1M • Lease 3d"]
+        PC_MP["<b>40 PC Lab MP</b><br/>192.168.21.10–.60<br/>PCQ 2M/1M • Lease 3d"]
+        SRV_PRK["<b>Server Proktor</b><br/>192.168.22.10–.20<br/>Priority 1 • CIR 10M"]
 
-        CORE_SW -->|"Kabel 1"| AP1
-        CORE_SW -->|"Kabel 2"| AP2
-        CORE_SW -->|"Kabel 3"| AP3
+        R2 -->|"Uplink LAN"| SW_TKA
+        SW_TKA --> PC_TJKT
+        SW_TKA --> PC_MP
+        SW_TKA --> SRV_PRK
     end
 
-    %% Zona Bengkel Jurusan
-    subgraph ZBJ["Zona Bengkel Jurusan (Pemisahan Beban Praktik)"]
-        R3["R3-BENGKEL-TKJ<br/>WAN: 10.10.10.3/24<br/>LAN: 192.168.30.1/24"]
-        R4["R4-BENGKEL-TBSM<br/>WAN: 10.10.10.4/24<br/>LAN: 192.168.40.1/24"]
-        R5["R5-BENGKEL-MP<br/>WAN: 10.10.10.5/24<br/>LAN: 192.168.50.1/24"]
+    subgraph ZRG["ZONA RUANG GURU — DHCP Pool: 10.10.10.100–.200"]
+        direction TB
+        AP1["<b>AP Tenda 1</b><br/>10.10.10.11/24 • Ch. 1 (Bridge)"]
+        AP2["<b>AP Tenda 2</b><br/>10.10.10.12/24 • Ch. 6 (Bridge)"]
+        AP3["<b>AP Tenda 3</b><br/>10.10.10.13/24 • Ch. 11 (Bridge)"]
+    end
 
-        SW_TKJ["Switch Lab TKJ<br/>DHCP: 192.168.30.10 - .50"]
-        SW_TBSM["Switch Lab TBSM<br/>DHCP: 192.168.40.10 - .50"]
-        SW_MP["Switch Lab MP<br/>DHCP: 192.168.50.10 - .50"]
+    subgraph ZAS["ZONA ADMINISTRASI & SISWA — Subnet: 10.10.10.0/24"]
+        direction TB
+        AP_GR["<b>AP Ruang GR / TU</b><br/>10.10.10.14/24 • Kepsek/Admin"]
+        AP_LT2["<b>AP Lantai 2</b><br/>10.10.10.15/24 • Selasar BYOD"]
+    end
+
+    subgraph ZBJ["ZONA BENGKEL JURUSAN — Pemisahan Beban Praktik"]
+        direction LR
+        R3["<b>R3-BENGKEL-TKJ</b><br/>WAN: 10.10.10.3/24<br/>LAN: 192.168.30.1/24<br/>Limit: 15M"]
+        R4["<b>R4-BENGKEL-TBSM</b><br/>WAN: 10.10.10.4/24<br/>LAN: 192.168.40.1/24<br/>Limit: 10M"]
+        R5["<b>R5-BENGKEL-MP</b><br/>WAN: 10.10.10.5/24<br/>LAN: 192.168.50.1/24<br/>Limit: 15M"]
+
+        SW_TKJ["<b>Switch Lab TKJ</b><br/>192.168.30.10–.50"]
+        SW_TBSM["<b>Switch Lab TBSM</b><br/>192.168.40.10–.50"]
+        SW_MP["<b>Switch Lab MP</b><br/>192.168.50.10–.50"]
 
         R3 -->|"ether2"| SW_TKJ
         R4 -->|"ether2"| SW_TBSM
         R5 -->|"ether2"| SW_MP
     end
 
-    CORE_SW -->|"Kabel 4 (10.10.10.3)"| R3
-    CORE_SW -->|"Kabel 5 (10.10.10.4)"| R4
-    CORE_SW -->|"Kabel 6 (10.10.10.5)"| R5
-
-    %% Zona Administrasi & Siswa Selasar
-    subgraph ZAS["Zona Administrasi & Siswa — Subnet: 10.10.10.0/24"]
-        AP_KEPSEK["AP Ruang GR<br/>IP: 10.10.10.14<br/>(Kepsek / Admin)"]
-        AP_LT2["AP Lantai 2<br/>IP: 10.10.10.15<br/>(Selasar Siswa BYOD)"]
-    end
-
-    CORE_SW -->|"Kabel 7"| AP_KEPSEK
+    CORE_SW ==>|"Kabel 9 VIP • CIR 75M (Prio 1)"| R2
+    CORE_SW -->|"Kabel 1"| AP1
+    CORE_SW -->|"Kabel 2"| AP2
+    CORE_SW -->|"Kabel 3"| AP3
+    CORE_SW -->|"Kabel 7"| AP_GR
     CORE_SW -->|"Kabel 8"| AP_LT2
+    CORE_SW -->|"Kabel 4"| R3
+    CORE_SW -->|"Kabel 5"| R4
+    CORE_SW -->|"Kabel 6"| R5
 
-    %% Zona VVIP Lab Ujian TKA
-    subgraph ZTKA["Zona VVIP Ujian TKA / CBT Online (Dedicated Gateway)"]
-        R2["R2-TKA-GATEWAY<br/>WAN: 10.10.10.2/24<br/>LAN TJKT ether2: 192.168.20.1/24<br/>LAN MP ether3: 192.168.21.1/24<br/>LAN Proktor ether4: 192.168.22.1/24"]
+    classDef core fill:#ffffff,stroke:#1e3a5f,stroke-width:2px,color:#0f172a
+    classDef device fill:#f8fafc,stroke:#64748b,stroke-width:1.4px,color:#0f172a
+    classDef vip fill:#ffffff,stroke:#991b1b,stroke-width:2px,color:#7f1d1d
 
-        SW_TKA["Switch Utama Gigabit Lab TKA<br/>(Cascade Switch 16p Gigabit)"]
-        PC_TJKT["42 PC Lab TJKT<br/>DHCP: 192.168.20.10 - .60"]
-        PC_MP["40 PC Lab MP<br/>DHCP: 192.168.21.10 - .60"]
-        SRV_PRK["Server Proktor & Pengawas<br/>IP: 192.168.22.10 - .20<br/>(Priority 1 - CIR 10M)"]
+    class CLOUD,MODEM,R1,CORE_SW core
+    class R2,SRV_PRK vip
+    class SW_TKA,PC_TJKT,PC_MP,AP1,AP2,AP3,AP_GR,AP_LT2,R3,R4,R5,SW_TKJ,SW_TBSM,SW_MP device
 
-        R2 -->|"Trunk / Uplink LAN"| SW_TKA
-        SW_TKA --> PC_TJKT
-        SW_TKA --> PC_MP
-        SW_TKA --> SRV_PRK
-    end
-
-    CORE_SW -->|"Kabel 9 VIP (10.10.10.2 - CIR 75M)"| R2
+    style ZTKA fill:#ffffff,stroke:#b91c1c,stroke-width:1.5px,stroke-dasharray:6 4
+    style ZRG  fill:#ffffff,stroke:#64748b,stroke-width:1.2px,stroke-dasharray:6 4
+    style ZAS  fill:#ffffff,stroke:#64748b,stroke-width:1.2px,stroke-dasharray:6 4
+    style ZBJ  fill:#ffffff,stroke:#64748b,stroke-width:1.2px,stroke-dasharray:6 4
 ```
+
+</details>
 
 ---
 
@@ -173,13 +191,13 @@ flowchart TD
 2. Buka terminal console masing-masing router.
 3. Import atau copy-paste isi file dari folder `Konfigurasi Router & Mikrotik/Simulasi GNS3/`.
 4. Uji koneksi internet simulator: `/ping 8.8.8.8` dari router mana pun.
-5. Panduan lengkap pengujian ada di [README-SIMULASI-GNS3.md](file:///d:/Belajar/Semester%205/Project/Project%20Konsultasi/Konfigurasi%20Router%20&%20Mikrotik/Simulasi%20GNS3/README-SIMULASI-GNS3.md).
+5. Panduan lengkap pengujian ada di [README-SIMULASI-GNS3.md](Konfigurasi%20Router%20%26%20Mikrotik/Simulasi%20GNS3/README-SIMULASI-GNS3.md).
 
 ### B. Untuk Implementasi Hardware Asli:
 1. Reset router hAP lite: **No Default Configuration** & **Do Not Backup**.
 2. Login Winbox via MAC Address.
 3. Paste script dari folder `Konfigurasi Router & Mikrotik/Implementasi Asli/`.
-4. Panduan kabel dan SOP hari-H ujian tersedia di [README-IMPLEMENTASI-ASLI.md](file:///d:/Belajar/Semester%205/Project/Project%20Konsultasi/Konfigurasi%20Router%20&%20Mikrotik/Implementasi%20Asli/README-IMPLEMENTASI-ASLI.md).
+4. Panduan kabel dan SOP hari-H ujian tersedia di [README-IMPLEMENTASI-ASLI.md](Konfigurasi%20Router%20%26%20Mikrotik/Implementasi%20Asli/README-IMPLEMENTASI-ASLI.md).
 
 ---
 

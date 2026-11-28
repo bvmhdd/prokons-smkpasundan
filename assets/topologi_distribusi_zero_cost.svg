@@ -1,1 +1,477 @@
-<svg id="mermaid-1792596952694" width="100%" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" style="max-width: none; width: 3679px; height: 1190px;" viewBox="-15 -15.5 3644.6796875 1155.046875" role="graphics-document document" aria-roledescription="flowchart-v2"><rect width="100%" height="100%" fill="#FFFFFF"></rect><style>#mermaid-1792596952694{font-family:"trebuchet ms",verdana,arial,sans-serif;font-size:16px;fill:#333;}#mermaid-1792596952694 .error-icon{fill:#552222;}#mermaid-1792596952694 .error-text{fill:#552222;stroke:#552222;}#mermaid-1792596952694 .edge-thickness-normal{stroke-width:2px;}#mermaid-1792596952694 .edge-thickness-thick{stroke-width:3.5px;}#mermaid-1792596952694 .edge-pattern-solid{stroke-dasharray:0;}#mermaid-1792596952694 .edge-pattern-dashed{stroke-dasharray:3;}#mermaid-1792596952694 .edge-pattern-dotted{stroke-dasharray:2;}#mermaid-1792596952694 .marker{fill:#333333;stroke:#333333;}#mermaid-1792596952694 .marker.cross{stroke:#333333;}#mermaid-1792596952694 svg{font-family:"trebuchet ms",verdana,arial,sans-serif;font-size:16px;}#mermaid-1792596952694 .label{font-family:"trebuchet ms",verdana,arial,sans-serif;color:#333;}#mermaid-1792596952694 .cluster-label text{fill:#333;}#mermaid-1792596952694 .cluster-label span,#mermaid-1792596952694 p{color:#333;}#mermaid-1792596952694 .label text,#mermaid-1792596952694 span,#mermaid-1792596952694 p{fill:#333;color:#333;}#mermaid-1792596952694 .node rect,#mermaid-1792596952694 .node circle,#mermaid-1792596952694 .node ellipse,#mermaid-1792596952694 .node polygon,#mermaid-1792596952694 .node path{fill:#ECECFF;stroke:#9370DB;stroke-width:1px;}#mermaid-1792596952694 .flowchart-label text{text-anchor:middle;}#mermaid-1792596952694 .node .katex path{fill:#000;stroke:#000;stroke-width:1px;}#mermaid-1792596952694 .node .label{text-align:center;}#mermaid-1792596952694 .node.clickable{cursor:pointer;}#mermaid-1792596952694 .arrowheadPath{fill:#333333;}#mermaid-1792596952694 .edgePath .path{stroke:#333333;stroke-width:2.0px;}#mermaid-1792596952694 .flowchart-link{stroke:#333333;fill:none;}#mermaid-1792596952694 .edgeLabel{background-color:#e8e8e8;text-align:center;}#mermaid-1792596952694 .edgeLabel rect{opacity:0.5;background-color:#e8e8e8;fill:#e8e8e8;}#mermaid-1792596952694 .labelBkg{background-color:rgba(232, 232, 232, 0.5);}#mermaid-1792596952694 .cluster rect{fill:#ffffde;stroke:#aaaa33;stroke-width:1px;}#mermaid-1792596952694 .cluster text{fill:#333;}#mermaid-1792596952694 .cluster span,#mermaid-1792596952694 p{color:#333;}#mermaid-1792596952694 div.mermaidTooltip{position:absolute;text-align:center;max-width:200px;padding:2px;font-family:"trebuchet ms",verdana,arial,sans-serif;font-size:12px;background:hsl(80, 100%, 96.2745098039%);border:1px solid #aaaa33;border-radius:2px;pointer-events:none;z-index:100;}#mermaid-1792596952694 .flowchartTitleText{text-anchor:middle;font-size:18px;fill:#333;}#mermaid-1792596952694 :root{--mermaid-font-family:"trebuchet ms",verdana,arial,sans-serif;}#mermaid-1792596952694 .ispStyle&gt;*{fill:rgb(224, 242, 254)!important;stroke:rgb(2, 132, 199)!important;stroke-width:2.5px!important;color:rgb(3, 105, 161)!important;}#mermaid-1792596952694 .ispStyle span{fill:rgb(224, 242, 254)!important;stroke:rgb(2, 132, 199)!important;stroke-width:2.5px!important;color:rgb(3, 105, 161)!important;}#mermaid-1792596952694 .ispStyle tspan{fill:rgb(3, 105, 161)!important;}#mermaid-1792596952694 .modemStyle&gt;*{fill:rgb(248, 250, 252)!important;stroke:rgb(100, 116, 139)!important;stroke-width:2px!important;color:rgb(51, 65, 85)!important;}#mermaid-1792596952694 .modemStyle span{fill:rgb(248, 250, 252)!important;stroke:rgb(100, 116, 139)!important;stroke-width:2px!important;color:rgb(51, 65, 85)!important;}#mermaid-1792596952694 .modemStyle tspan{fill:rgb(51, 65, 85)!important;}#mermaid-1792596952694 .r1Style&gt;*{fill:rgb(254, 243, 199)!important;stroke:rgb(217, 119, 6)!important;stroke-width:3px!important;color:rgb(146, 64, 14)!important;}#mermaid-1792596952694 .r1Style span{fill:rgb(254, 243, 199)!important;stroke:rgb(217, 119, 6)!important;stroke-width:3px!important;color:rgb(146, 64, 14)!important;}#mermaid-1792596952694 .r1Style tspan{fill:rgb(146, 64, 14)!important;}#mermaid-1792596952694 .coreSwStyle&gt;*{fill:rgb(220, 252, 231)!important;stroke:rgb(22, 163, 74)!important;stroke-width:2.5px!important;color:rgb(21, 128, 61)!important;}#mermaid-1792596952694 .coreSwStyle span{fill:rgb(220, 252, 231)!important;stroke:rgb(22, 163, 74)!important;stroke-width:2.5px!important;color:rgb(21, 128, 61)!important;}#mermaid-1792596952694 .coreSwStyle tspan{fill:rgb(21, 128, 61)!important;}#mermaid-1792596952694 .apStyle&gt;*{fill:rgb(245, 243, 255)!important;stroke:rgb(139, 92, 246)!important;stroke-width:2px!important;color:rgb(109, 40, 217)!important;}#mermaid-1792596952694 .apStyle span{fill:rgb(245, 243, 255)!important;stroke:rgb(139, 92, 246)!important;stroke-width:2px!important;color:rgb(109, 40, 217)!important;}#mermaid-1792596952694 .apStyle tspan{fill:rgb(109, 40, 217)!important;}#mermaid-1792596952694 .apAdminStyle&gt;*{fill:rgb(255, 237, 213)!important;stroke:rgb(234, 88, 12)!important;stroke-width:2px!important;color:rgb(154, 52, 18)!important;}#mermaid-1792596952694 .apAdminStyle span{fill:rgb(255, 237, 213)!important;stroke:rgb(234, 88, 12)!important;stroke-width:2px!important;color:rgb(154, 52, 18)!important;}#mermaid-1792596952694 .apAdminStyle tspan{fill:rgb(154, 52, 18)!important;}#mermaid-1792596952694 .bengkelRStyle&gt;*{fill:rgb(219, 234, 254)!important;stroke:rgb(37, 99, 235)!important;stroke-width:2px!important;color:rgb(30, 64, 175)!important;}#mermaid-1792596952694 .bengkelRStyle span{fill:rgb(219, 234, 254)!important;stroke:rgb(37, 99, 235)!important;stroke-width:2px!important;color:rgb(30, 64, 175)!important;}#mermaid-1792596952694 .bengkelRStyle tspan{fill:rgb(30, 64, 175)!important;}#mermaid-1792596952694 .swStyle&gt;*{fill:rgb(248, 250, 252)!important;stroke:rgb(148, 163, 184)!important;stroke-width:1.5px!important;color:rgb(71, 85, 105)!important;}#mermaid-1792596952694 .swStyle span{fill:rgb(248, 250, 252)!important;stroke:rgb(148, 163, 184)!important;stroke-width:1.5px!important;color:rgb(71, 85, 105)!important;}#mermaid-1792596952694 .swStyle tspan{fill:rgb(71, 85, 105)!important;}#mermaid-1792596952694 .r2Style&gt;*{fill:rgb(254, 226, 226)!important;stroke:rgb(220, 38, 38)!important;stroke-width:3px!important;color:rgb(153, 27, 27)!important;}#mermaid-1792596952694 .r2Style span{fill:rgb(254, 226, 226)!important;stroke:rgb(220, 38, 38)!important;stroke-width:3px!important;color:rgb(153, 27, 27)!important;}#mermaid-1792596952694 .r2Style tspan{fill:rgb(153, 27, 27)!important;}#mermaid-1792596952694 .tkaClientStyle&gt;*{fill:rgb(239, 246, 255)!important;stroke:rgb(59, 130, 246)!important;stroke-width:1.5px!important;color:rgb(30, 64, 175)!important;}#mermaid-1792596952694 .tkaClientStyle span{fill:rgb(239, 246, 255)!important;stroke:rgb(59, 130, 246)!important;stroke-width:1.5px!important;color:rgb(30, 64, 175)!important;}#mermaid-1792596952694 .tkaClientStyle tspan{fill:rgb(30, 64, 175)!important;}#mermaid-1792596952694 .proktorStyle&gt;*{fill:rgb(254, 249, 195)!important;stroke:rgb(202, 138, 4)!important;stroke-width:2.5px!important;color:rgb(133, 77, 14)!important;}#mermaid-1792596952694 .proktorStyle span{fill:rgb(254, 249, 195)!important;stroke:rgb(202, 138, 4)!important;stroke-width:2.5px!important;color:rgb(133, 77, 14)!important;}#mermaid-1792596952694 .proktorStyle tspan{fill:rgb(133, 77, 14)!important;}</style><g><marker id="mermaid-1792596952694_flowchart-pointEnd" class="marker flowchart" viewBox="0 0 10 10" refX="6" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"></path></marker><marker id="mermaid-1792596952694_flowchart-pointStart" class="marker flowchart" viewBox="0 0 10 10" refX="4.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M 0 5 L 10 10 L 10 0 z" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"></path></marker><marker id="mermaid-1792596952694_flowchart-circleEnd" class="marker flowchart" viewBox="0 0 10 10" refX="11" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"></circle></marker><marker id="mermaid-1792596952694_flowchart-circleStart" class="marker flowchart" viewBox="0 0 10 10" refX="-1" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"></circle></marker><marker id="mermaid-1792596952694_flowchart-crossEnd" class="marker cross flowchart" viewBox="0 0 11 11" refX="12" refY="5.2" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M 1,1 l 9,9 M 10,1 l -9,9" class="arrowMarkerPath" style="stroke-width: 2; stroke-dasharray: 1, 0;"></path></marker><marker id="mermaid-1792596952694_flowchart-crossStart" class="marker cross flowchart" viewBox="0 0 11 11" refX="-1" refY="5.2" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M 1,1 l 9,9 M 10,1 l -9,9" class="arrowMarkerPath" style="stroke-width: 2; stroke-dasharray: 1, 0;"></path></marker><g class="root"><g class="clusters"><g class="cluster default flowchart-label" id="ZTKA"><rect style="" rx="0" ry="0" x="0" y="666.546875" width="795.859375" height="465"></rect><g class="cluster-label" transform="translate(140.2265625, 666.546875)"><foreignObject width="515.40625" height="20"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="nodeLabel">⭐ Zona VVIP: Laboratorium Ujian TKA / CBT Online (Dedicated Gateway)</span></div></foreignObject></g></g><g class="cluster default flowchart-label" id="ZAS"><rect style="" rx="0" ry="0" x="815.859375" y="666.546875" width="430.703125" height="160"></rect><g class="cluster-label" transform="translate(837.7421875, 666.546875)"><foreignObject width="386.9375" height="20"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="nodeLabel">🏢 Zona Administrasi &amp; Siswa — Subnet: 10.10.10.0/24</span></div></foreignObject></g></g><g class="cluster default flowchart-label" id="ZBJ"><rect style="" rx="0" ry="0" x="2839.1640625" y="666.546875" width="782.515625" height="303"></rect><g class="cluster-label" transform="translate(3045.3828125, 666.546875)"><foreignObject width="370.078125" height="20"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="nodeLabel">🔧 Zona Bengkel Jurusan (Pemisahan Beban Praktik)</span></div></foreignObject></g></g><g class="cluster default flowchart-label" id="ZRG"><rect style="" rx="0" ry="0" x="1266.5625" y="523.546875" width="1552.6015625" height="303"></rect><g class="cluster-label" transform="translate(1813.41796875, 523.546875)"><foreignObject width="458.890625" height="20"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="nodeLabel">🏫 Zona Ruang Guru (Beban Tinggi) — DHCP: 10.10.10.100 - .200</span></div></foreignObject></g></g></g><g class="edgePaths"><path d="M2064.813,184.547L2064.813,189.964C2064.813,195.38,2064.813,206.214,2064.813,216.164C2064.813,226.114,2064.813,235.18,2064.813,239.714L2064.813,244.247" id="L-CLOUD-MODEM-0" class=" edge-thickness-thick edge-pattern-solid flowchart-link LS-CLOUD LE-MODEM" style="stroke-width: 3.5px;fill:none;" marker-end="url(#mermaid-1792596952694_flowchart-pointEnd)"></path><path d="M2064.813,302.547L2064.813,307.964C2064.813,313.38,2064.813,324.214,2064.813,334.164C2064.813,344.114,2064.813,353.18,2064.813,357.714L2064.813,362.247" id="L-MODEM-R1-0" class=" edge-thickness-thick edge-pattern-solid flowchart-link LS-MODEM LE-R1" style="stroke-width: 3.5px;fill:none;" marker-end="url(#mermaid-1792596952694_flowchart-pointEnd)"></path><path d="M2064.813,458.547L2064.813,463.964C2064.813,469.38,2064.813,480.214,2064.813,491.047C2064.813,501.88,2064.813,512.714,2064.813,521.414C2064.813,530.114,2064.813,536.68,2064.813,539.964L2064.813,543.247" id="L-R1-CORE_SW-0" class=" edge-thickness-thick edge-pattern-solid flowchart-link LS-R1 LE-CORE_SW" style="stroke-width: 3.5px;fill:none;" marker-end="url(#mermaid-1792596952694_flowchart-pointEnd)"></path><path d="M1965.894,601.547L1945.674,606.964C1925.455,612.38,1885.017,623.214,1864.797,634.047C1844.578,644.88,1844.578,655.714,1844.578,667.58C1844.578,679.447,1844.578,692.347,1844.578,698.797L1844.578,705.247" id="L-CORE_SW-AP1-0" class=" edge-thickness-normal edge-pattern-solid flowchart-link LS-CORE_SW LE-AP1" style="fill:none;" marker-end="url(#mermaid-1792596952694_flowchart-pointEnd)"></path><path d="M2064.813,601.547L2064.813,606.964C2064.813,612.38,2064.813,623.214,2064.813,634.047C2064.813,644.88,2064.813,655.714,2064.813,667.58C2064.813,679.447,2064.813,692.347,2064.813,698.797L2064.813,705.247" id="L-CORE_SW-AP2-0" class=" edge-thickness-normal edge-pattern-solid flowchart-link LS-CORE_SW LE-AP2" style="fill:none;" marker-end="url(#mermaid-1792596952694_flowchart-pointEnd)"></path><path d="M2165.616,601.547L2186.22,606.964C2206.825,612.38,2248.033,623.214,2268.638,634.047C2289.242,644.88,2289.242,655.714,2289.242,667.58C2289.242,679.447,2289.242,692.347,2289.242,698.797L2289.242,705.247" id="L-CORE_SW-AP3-0" class=" edge-thickness-normal edge-pattern-solid flowchart-link LS-CORE_SW LE-AP3" style="fill:none;" marker-end="url(#mermaid-1792596952694_flowchart-pointEnd)"></path><path d="M2976.25,782.547L2976.25,789.88C2976.25,797.214,2976.25,811.88,2976.25,824.63C2976.25,837.38,2976.25,848.214,2976.25,858.164C2976.25,868.114,2976.25,877.18,2976.25,881.714L2976.25,886.247" id="L-R3-SW_TKJ-0" class=" edge-thickness-normal edge-pattern-solid flowchart-link LS-R3 LE-SW_TKJ" style="fill:none;" marker-end="url(#mermaid-1792596952694_flowchart-pointEnd)"></path><path d="M3230.422,782.547L3230.422,789.88C3230.422,797.214,3230.422,811.88,3230.422,824.63C3230.422,837.38,3230.422,848.214,3230.422,858.164C3230.422,868.114,3230.422,877.18,3230.422,881.714L3230.422,886.247" id="L-R4-SW_TBSM-0" class=" edge-thickness-normal edge-pattern-solid flowchart-link LS-R4 LE-SW_TBSM" style="fill:none;" marker-end="url(#mermaid-1792596952694_flowchart-pointEnd)"></path><path d="M3484.594,782.547L3484.594,789.88C3484.594,797.214,3484.594,811.88,3484.594,824.63C3484.594,837.38,3484.594,848.214,3484.594,858.164C3484.594,868.114,3484.594,877.18,3484.594,881.714L3484.594,886.247" id="L-R5-SW_MP-0" class=" edge-thickness-normal edge-pattern-solid flowchart-link LS-R5 LE-SW_MP" style="fill:none;" marker-end="url(#mermaid-1792596952694_flowchart-pointEnd)"></path><path d="M2228.76,601.547L2262.272,606.964C2295.783,612.38,2362.805,623.214,2396.317,634.047C2429.828,644.88,2429.828,655.714,2505.711,672.24C2581.593,688.766,2733.358,710.986,2809.241,722.096L2885.123,733.205" id="L-CORE_SW-R3-0" class=" edge-thickness-normal edge-pattern-solid flowchart-link LS-CORE_SW LE-R3" style="fill:none;" marker-end="url(#mermaid-1792596952694_flowchart-pointEnd)"></path><path d="M2287.227,600.441L2336.283,606.042C2385.339,611.643,2483.451,622.845,2532.507,633.863C2581.563,644.88,2581.563,655.714,2674.515,672.591C2767.468,689.468,2953.373,712.389,3046.326,723.849L3139.279,735.31" id="L-CORE_SW-R4-0" class=" edge-thickness-normal edge-pattern-solid flowchart-link LS-CORE_SW LE-R4" style="fill:none;" marker-end="url(#mermaid-1792596952694_flowchart-pointEnd)"></path><path d="M2287.227,594.677L2361.572,601.239C2435.917,607.8,2584.607,620.924,2658.952,632.902C2733.297,644.88,2733.297,655.714,2843.321,672.846C2953.345,689.978,3173.393,713.409,3283.417,725.125L3393.441,736.841" id="L-CORE_SW-R5-0" class=" edge-thickness-normal edge-pattern-solid flowchart-link LS-CORE_SW LE-R5" style="fill:none;" marker-end="url(#mermaid-1792596952694_flowchart-pointEnd)"></path><path d="M1849.619,601.547L1805.633,606.964C1761.647,612.38,1673.675,623.214,1629.689,634.047C1585.703,644.88,1585.703,655.714,1488.413,672.889C1391.124,690.064,1196.544,713.581,1099.255,725.339L1001.965,737.098" id="L-CORE_SW-AP_KEPSEK-0" class=" edge-thickness-normal edge-pattern-solid flowchart-link LS-CORE_SW LE-AP_KEPSEK" style="fill:none;" marker-end="url(#mermaid-1792596952694_flowchart-pointEnd)"></path><path d="M1907.756,601.547L1875.654,606.964C1843.551,612.38,1779.346,623.214,1747.243,634.047C1715.141,644.88,1715.141,655.714,1632.086,672.469C1549.032,689.224,1382.923,711.9,1299.868,723.239L1216.814,734.577" id="L-CORE_SW-AP_LT2-0" class=" edge-thickness-normal edge-pattern-solid flowchart-link LS-CORE_SW LE-AP_LT2" style="fill:none;" marker-end="url(#mermaid-1792596952694_flowchart-pointEnd)"></path><path d="M391.258,801.547L391.258,805.714C391.258,809.88,391.258,818.214,391.258,827.797C391.258,837.38,391.258,848.214,391.258,858.164C391.258,868.114,391.258,877.18,391.258,881.714L391.258,886.247" id="L-R2-SW_TKA-0" class=" edge-thickness-thick edge-pattern-solid flowchart-link LS-R2 LE-SW_TKA" style="stroke-width: 3.5px;fill:none;" marker-end="url(#mermaid-1792596952694_flowchart-pointEnd)"></path><path d="M271.031,942.407L248.707,946.93C226.383,951.454,181.734,960.5,159.41,970.44C137.086,980.38,137.086,991.214,137.086,1002.747C137.086,1014.28,137.086,1026.514,137.086,1032.63L137.086,1038.747" id="L-SW_TKA-PC_TJKT-0" class=" edge-thickness-thick edge-pattern-solid flowchart-link LS-SW_TKA LE-PC_TJKT" style="stroke-width: 3.5px;fill:none;" marker-end="url(#mermaid-1792596952694_flowchart-pointEnd)"></path><path d="M391.258,944.547L391.258,948.714C391.258,952.88,391.258,961.214,391.258,970.797C391.258,980.38,391.258,991.214,391.258,1002.747C391.258,1014.28,391.258,1026.514,391.258,1032.63L391.258,1038.747" id="L-SW_TKA-PC_MP-0" class=" edge-thickness-thick edge-pattern-solid flowchart-link LS-SW_TKA LE-PC_MP" style="stroke-width: 3.5px;fill:none;" marker-end="url(#mermaid-1792596952694_flowchart-pointEnd)"></path><path d="M511.484,941.784L534.921,946.411C558.357,951.038,605.229,960.293,628.665,970.336C652.102,980.38,652.102,991.214,652.102,1001.164C652.102,1011.114,652.102,1020.18,652.102,1024.714L652.102,1029.247" id="L-SW_TKA-SRV_PRK-0" class=" edge-thickness-thick edge-pattern-solid flowchart-link LS-SW_TKA LE-SRV_PRK" style="stroke-width: 3.5px;fill:none;" marker-end="url(#mermaid-1792596952694_flowchart-pointEnd)"></path><path d="M1842.398,594.749L1768.461,601.299C1694.523,607.848,1546.648,620.948,1472.711,632.914C1398.773,644.88,1398.773,655.714,1261.789,672.007C1124.805,688.301,850.837,710.055,713.853,720.932L576.869,731.809" id="L-CORE_SW-R2-0" class=" edge-thickness-thick edge-pattern-solid flowchart-link LS-CORE_SW LE-R2" style="stroke-width: 3.5px;fill:none;" marker-end="url(#mermaid-1792596952694_flowchart-pointEnd)"></path></g><g class="edgeLabels"><g class="edgeLabel" transform="translate(2064.8125, 217.046875)"><g class="label" transform="translate(-76.4296875, -7.5)"><foreignObject width="152.859375" height="15"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel">Kabel Fiber Optic Drop</span></div></foreignObject></g></g><g class="edgeLabel" transform="translate(2064.8125, 335.046875)"><g class="label" transform="translate(-87.7421875, -7.5)"><foreignObject width="175.484375" height="15"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel">Satu Kabel Utama (ether1)</span></div></foreignObject></g></g><g class="edgeLabel" transform="translate(2064.8125, 491.046875)"><g class="label" transform="translate(-126.1953125, -7.5)"><foreignObject width="252.390625" height="15"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel">Kabel Distribusi Backbone (10.10.10.1)</span></div></foreignObject></g></g><g class="edgeLabel" transform="translate(1844.578125, 634.046875)"><g class="label" transform="translate(-54.71875, -7.5)"><foreignObject width="109.4375" height="15"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel">Port 1 (Kabel 1)</span></div></foreignObject></g></g><g class="edgeLabel" transform="translate(2064.8125, 634.046875)"><g class="label" transform="translate(-54.71875, -7.5)"><foreignObject width="109.4375" height="15"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel">Port 2 (Kabel 2)</span></div></foreignObject></g></g><g class="edgeLabel" transform="translate(2289.2421875, 634.046875)"><g class="label" transform="translate(-54.71875, -7.5)"><foreignObject width="109.4375" height="15"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel">Port 3 (Kabel 3)</span></div></foreignObject></g></g><g class="edgeLabel" transform="translate(2976.25, 859.046875)"><g class="label" transform="translate(-27.4921875, -7.5)"><foreignObject width="54.984375" height="15"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel">ether2</span></div></foreignObject></g></g><g class="edgeLabel" transform="translate(3230.421875, 859.046875)"><g class="label" transform="translate(-27.4921875, -7.5)"><foreignObject width="54.984375" height="15"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel">ether2</span></div></foreignObject></g></g><g class="edgeLabel" transform="translate(3484.59375, 859.046875)"><g class="label" transform="translate(-27.4921875, -7.5)"><foreignObject width="54.984375" height="15"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel">ether2</span></div></foreignObject></g></g><g class="edgeLabel" transform="translate(2429.828125, 634.046875)"><g class="label" transform="translate(-65.8671875, -7.5)"><foreignObject width="131.734375" height="15"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel">Port 4 (10.10.10.3)</span></div></foreignObject></g></g><g class="edgeLabel" transform="translate(2581.5625, 634.046875)"><g class="label" transform="translate(-65.8671875, -7.5)"><foreignObject width="131.734375" height="15"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel">Port 5 (10.10.10.4)</span></div></foreignObject></g></g><g class="edgeLabel" transform="translate(2733.296875, 634.046875)"><g class="label" transform="translate(-65.8671875, -7.5)"><foreignObject width="131.734375" height="15"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel">Port 6 (10.10.10.5)</span></div></foreignObject></g></g><g class="edgeLabel" transform="translate(1585.703125, 634.046875)"><g class="label" transform="translate(-54.71875, -7.5)"><foreignObject width="109.4375" height="15"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel">Port 7 (Kabel 7)</span></div></foreignObject></g></g><g class="edgeLabel" transform="translate(1715.140625, 634.046875)"><g class="label" transform="translate(-54.71875, -7.5)"><foreignObject width="109.4375" height="15"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel">Port 8 (Kabel 8)</span></div></foreignObject></g></g><g class="edgeLabel" transform="translate(391.2578125, 859.046875)"><g class="label" transform="translate(-64.234375, -7.5)"><foreignObject width="128.46875" height="15"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel">Trunk / Uplink LAN</span></div></foreignObject></g></g><g class="edgeLabel"><g class="label" transform="translate(-7, -7.5)"><foreignObject width="14" height="15"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject></g></g><g class="edgeLabel"><g class="label" transform="translate(-7, -7.5)"><foreignObject width="14" height="15"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject></g></g><g class="edgeLabel"><g class="label" transform="translate(-7, -7.5)"><foreignObject width="14" height="15"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject></g></g><g class="edgeLabel" transform="translate(1398.7734375, 634.046875)"><g class="label" transform="translate(-112.2109375, -7.5)"><foreignObject width="224.421875" height="15"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel">Kabel 9 VIP (10.10.10.2 - CIR 75M)</span></div></foreignObject></g></g></g><g class="nodes"><g class="node default r2Style flowchart-label" id="flowchart-R2-43" data-node="true" data-id="R2" transform="translate(391.2578125, 746.546875)"><rect class="basic label-container" style="" rx="0" ry="0" x="-180.328125" y="-55" width="360.65625" height="110"></rect><g class="label" style="" transform="translate(-172.828125, -47.5)"><rect></rect><foreignObject width="345.65625" height="95"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="nodeLabel"><b>R2-TKA-GATEWAY (MikroTik hAP lite)</b><br>• WAN ether1: 10.10.10.2/24 (Prioritas VIP 75M)<br>• LAN TJKT ether2: 192.168.20.1/24<br>• LAN MP ether3: 192.168.21.1/24<br>• LAN Proktor ether4: 192.168.22.1/24</span></div></foreignObject></g></g><g class="node default coreSwStyle flowchart-label" id="flowchart-SW_TKA-44" data-node="true" data-id="SW_TKA" transform="translate(391.2578125, 918.046875)"><rect class="basic label-container" style="" rx="0" ry="0" x="-120.2265625" y="-26.5" width="240.453125" height="53"></rect><g class="label" style="" transform="translate(-112.7265625, -19)"><rect></rect><foreignObject width="225.453125" height="38"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="nodeLabel"><b>Switch Utama Gigabit Lab TKA</b><br>(Cascade Switch 16p Gigabit)</span></div></foreignObject></g></g><g class="node default tkaClientStyle flowchart-label" id="flowchart-PC_TJKT-45" data-node="true" data-id="PC_TJKT" transform="translate(137.0859375, 1070.546875)"><rect class="basic label-container" style="" rx="0" ry="0" x="-102.0859375" y="-26.5" width="204.171875" height="53"></rect><g class="label" style="" transform="translate(-94.5859375, -19)"><rect></rect><foreignObject width="189.171875" height="38"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="nodeLabel"><b>42 PC Lab TJKT</b><br>DHCP: 192.168.20.10 - .60</span></div></foreignObject></g></g><g class="node default tkaClientStyle flowchart-label" id="flowchart-PC_MP-46" data-node="true" data-id="PC_MP" transform="translate(391.2578125, 1070.546875)"><rect class="basic label-container" style="" rx="0" ry="0" x="-102.0859375" y="-26.5" width="204.171875" height="53"></rect><g class="label" style="" transform="translate(-94.5859375, -19)"><rect></rect><foreignObject width="189.171875" height="38"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="nodeLabel"><b>40 PC Lab MP</b><br>DHCP: 192.168.21.10 - .60</span></div></foreignObject></g></g><g class="node default proktorStyle flowchart-label" id="flowchart-SRV_PRK-47" data-node="true" data-id="SRV_PRK" transform="translate(652.1015625, 1070.546875)"><rect class="basic label-container" style="" rx="0" ry="0" x="-108.7578125" y="-36" width="217.515625" height="72"></rect><g class="label" style="" transform="translate(-101.2578125, -28.5)"><rect></rect><foreignObject width="202.515625" height="57"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="nodeLabel"><b>Server Proktor &amp; Pengawas</b><br>IP: 192.168.22.10 - .20<br><b>PRIORITY 1 (CIR 10M)</b></span></div></foreignObject></g></g><g class="node default apAdminStyle flowchart-label" id="flowchart-AP_KEPSEK-37" data-node="true" data-id="AP_KEPSEK" transform="translate(923.78125, 746.546875)"><rect class="basic label-container" style="" rx="0" ry="0" x="-72.921875" y="-36" width="145.84375" height="72"></rect><g class="label" style="" transform="translate(-65.421875, -28.5)"><rect></rect><foreignObject width="130.84375" height="57"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="nodeLabel"><b>AP Ruang GR / TU</b><br>IP: 10.10.10.14<br>(Kepsek / Admin)</span></div></foreignObject></g></g><g class="node default apAdminStyle flowchart-label" id="flowchart-AP_LT2-38" data-node="true" data-id="AP_LT2" transform="translate(1129.1328125, 746.546875)"><rect class="basic label-container" style="" rx="0" ry="0" x="-82.4296875" y="-36" width="164.859375" height="72"></rect><g class="label" style="" transform="translate(-74.9296875, -28.5)"><rect></rect><foreignObject width="149.859375" height="57"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="nodeLabel"><b>AP Lantai 2</b><br>IP: 10.10.10.15<br>(Selasar Siswa BYOD)</span></div></foreignObject></g></g><g class="node default bengkelRStyle flowchart-label" id="flowchart-R3-19" data-node="true" data-id="R3" transform="translate(2976.25, 746.546875)"><rect class="basic label-container" style="" rx="0" ry="0" x="-85.8828125" y="-36" width="171.765625" height="72"></rect><g class="label" style="" transform="translate(-78.3828125, -28.5)"><rect></rect><foreignObject width="156.765625" height="57"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="nodeLabel"><b>R3-BENGKEL-TKJ</b><br>WAN: 10.10.10.3/24<br>LAN: 192.168.30.1/24</span></div></foreignObject></g></g><g class="node default bengkelRStyle flowchart-label" id="flowchart-R4-20" data-node="true" data-id="R4" transform="translate(3230.421875, 746.546875)"><rect class="basic label-container" style="" rx="0" ry="0" x="-85.8828125" y="-36" width="171.765625" height="72"></rect><g class="label" style="" transform="translate(-78.3828125, -28.5)"><rect></rect><foreignObject width="156.765625" height="57"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="nodeLabel"><b>R4-BENGKEL-TBSM</b><br>WAN: 10.10.10.4/24<br>LAN: 192.168.40.1/24</span></div></foreignObject></g></g><g class="node default bengkelRStyle flowchart-label" id="flowchart-R5-21" data-node="true" data-id="R5" transform="translate(3484.59375, 746.546875)"><rect class="basic label-container" style="" rx="0" ry="0" x="-85.8828125" y="-36" width="171.765625" height="72"></rect><g class="label" style="" transform="translate(-78.3828125, -28.5)"><rect></rect><foreignObject width="156.765625" height="57"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="nodeLabel"><b>R5-BENGKEL-MP</b><br>WAN: 10.10.10.5/24<br>LAN: 192.168.50.1/24</span></div></foreignObject></g></g><g class="node default swStyle flowchart-label" id="flowchart-SW_TKJ-22" data-node="true" data-id="SW_TKJ" transform="translate(2976.25, 918.046875)"><rect class="basic label-container" style="" rx="0" ry="0" x="-102.0859375" y="-26.5" width="204.171875" height="53"></rect><g class="label" style="" transform="translate(-94.5859375, -19)"><rect></rect><foreignObject width="189.171875" height="38"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="nodeLabel">Switch Lab TKJ<br>DHCP: 192.168.30.10 - .50</span></div></foreignObject></g></g><g class="node default swStyle flowchart-label" id="flowchart-SW_TBSM-23" data-node="true" data-id="SW_TBSM" transform="translate(3230.421875, 918.046875)"><rect class="basic label-container" style="" rx="0" ry="0" x="-102.0859375" y="-26.5" width="204.171875" height="53"></rect><g class="label" style="" transform="translate(-94.5859375, -19)"><rect></rect><foreignObject width="189.171875" height="38"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="nodeLabel">Switch Lab TBSM<br>DHCP: 192.168.40.10 - .50</span></div></foreignObject></g></g><g class="node default swStyle flowchart-label" id="flowchart-SW_MP-24" data-node="true" data-id="SW_MP" transform="translate(3484.59375, 918.046875)"><rect class="basic label-container" style="" rx="0" ry="0" x="-102.0859375" y="-26.5" width="204.171875" height="53"></rect><g class="label" style="" transform="translate(-94.5859375, -19)"><rect></rect><foreignObject width="189.171875" height="38"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="nodeLabel">Switch Lab MP<br>DHCP: 192.168.50.10 - .50</span></div></foreignObject></g></g><g class="node default apStyle flowchart-label" id="flowchart-AP1-10" data-node="true" data-id="AP1" transform="translate(1844.578125, 746.546875)"><rect class="basic label-container" style="" rx="0" ry="0" x="-85.1171875" y="-36" width="170.234375" height="72"></rect><g class="label" style="" transform="translate(-77.6171875, -28.5)"><rect></rect><foreignObject width="155.234375" height="57"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="nodeLabel"><b>AP Tenda 1</b><br>IP: 10.10.10.11<br>Channel 1 (Bridge AP)</span></div></foreignObject></g></g><g class="node default apStyle flowchart-label" id="flowchart-AP2-11" data-node="true" data-id="AP2" transform="translate(2064.8125, 746.546875)"><rect class="basic label-container" style="" rx="0" ry="0" x="-85.1171875" y="-36" width="170.234375" height="72"></rect><g class="label" style="" transform="translate(-77.6171875, -28.5)"><rect></rect><foreignObject width="155.234375" height="57"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="nodeLabel"><b>AP Tenda 2</b><br>IP: 10.10.10.12<br>Channel 6 (Bridge AP)</span></div></foreignObject></g></g><g class="node default apStyle flowchart-label" id="flowchart-AP3-12" data-node="true" data-id="AP3" transform="translate(2289.2421875, 746.546875)"><rect class="basic label-container" style="" rx="0" ry="0" x="-89.3125" y="-36" width="178.625" height="72"></rect><g class="label" style="" transform="translate(-81.8125, -28.5)"><rect></rect><foreignObject width="163.625" height="57"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="nodeLabel"><b>AP Tenda 3</b><br>IP: 10.10.10.13<br>Channel 11 (Bridge AP)</span></div></foreignObject></g></g><g class="node default coreSwStyle flowchart-label" id="flowchart-CORE_SW-7" data-node="true" data-id="CORE_SW" transform="translate(2064.8125, 575.046875)"><rect class="basic label-container" style="" rx="0" ry="0" x="-222.4140625" y="-26.5" width="444.828125" height="53"></rect><g class="label" style="" transform="translate(-214.9140625, -19)"><rect></rect><foreignObject width="429.828125" height="38"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="nodeLabel"><b>GIGABIT CORE SWITCH (TP-Link 16/24 Port)</b><br>Terminal Distribusi Pusat Backbone • Subnet: 10.10.10.0/24</span></div></foreignObject></g></g><g class="node default ispStyle flowchart-label" id="flowchart-CLOUD-0" data-node="true" data-id="CLOUD" transform="translate(2064.8125, 92.2734375)"><circle style="" rx="0" ry="0" r="92.2734375" width="184.546875" height="55"></circle><g class="label" style="" transform="translate(-84.7734375, -20)"><rect></rect><foreignObject width="169.546875" height="40"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="nodeLabel">☁️ Cloud / Internet ISP<br><b>100 Mbps Dedicated</b></span></div></foreignObject></g></g><g class="node default modemStyle flowchart-label" id="flowchart-MODEM-1" data-node="true" data-id="MODEM" transform="translate(2064.8125, 276.046875)"><rect class="basic label-container" style="" rx="0" ry="0" x="-99.1328125" y="-26.5" width="198.265625" height="53"></rect><g class="label" style="" transform="translate(-91.6328125, -19)"><rect></rect><foreignObject width="183.265625" height="38"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="nodeLabel">Modem ISP Fibernet 100M<br>(192.168.1.1 / IP Publik)</span></div></foreignObject></g></g><g class="node default r1Style flowchart-label" id="flowchart-R1-2" data-node="true" data-id="R1" transform="translate(2064.8125, 413.046875)"><rect class="basic label-container" style="" rx="0" ry="0" x="-181.71875" y="-45.5" width="363.4375" height="91"></rect><g class="label" style="" transform="translate(-174.21875, -38)"><rect></rect><foreignObject width="348.4375" height="76"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="nodeLabel"><b>R1-CORE-ROUTER (Otak Utama &amp; NAT Pusat)</b><br>WAN ether1: DHCP Client / Static<br>LAN ether2: 10.10.10.1/24 (Backbone Distribusi)<br>Simulator: 8.8.8.8/32 (GNS3 Offline Testing)</span></div></foreignObject></g></g></g></g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1140" viewBox="0 0 1600 1140">
+  <defs>
+    <style>
+      .sans { font-family: Arial, 'Liberation Sans', 'Segoe UI', Helvetica, sans-serif; }
+      .mono { font-family: 'Consolas', 'Courier New', monospace; }
+      .doc-title { font-size: 19px; font-weight: 700; fill: #0F172A; letter-spacing: 0.2px; }
+      .doc-sub   { font-size: 12.5px; font-weight: 400; fill: #475569; }
+      .meta-lbl  { font-size: 11.5px; font-weight: 700; fill: #334155; }
+      .meta-val  { font-size: 11.5px; font-weight: 400; fill: #475569; }
+      .zone-hdr  { font-size: 12.5px; font-weight: 700; fill: #0F172A; letter-spacing: 0.3px; }
+      .zone-sub  { font-size: 11.5px; font-weight: 400; fill: #475569; }
+      .node-hdr  { font-size: 13px; font-weight: 700; fill: #0F172A; }
+      .node-txt  { font-size: 11.5px; font-weight: 400; fill: #334155; }
+      .node-ip   { font-size: 11.5px; font-weight: 600; fill: #1E3A5F; }
+      .vip-hdr   { font-size: 13px; font-weight: 700; fill: #991B1B; }
+      .vip-ip    { font-size: 11.5px; font-weight: 600; fill: #991B1B; }
+      .edge-lbl  { font-size: 11px; font-weight: 600; fill: #334155; }
+      .edge-vip  { font-size: 11.5px; font-weight: 700; fill: #991B1B; }
+      .tbl-hdr   { font-size: 11.5px; font-weight: 700; fill: #0F172A; }
+      .tbl-txt   { font-size: 11.5px; font-weight: 400; fill: #334155; }
+    </style>
+
+    <!-- Simple crisp technical arrowheads -->
+    <marker id="arr-dark" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+    <marker id="arr-vip" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#B91C1C"/>
+    </marker>
+
+
+    <!-- Classic Network Cloud -->
+    <g id="icon-cloud">
+      <path d="M-30,10 C-38,10 -44,4 -44,-3 C-44,-10 -38,-15 -31,-16 C-29,-25 -20,-31 -10,-31 C-1,-31 7,-26 11,-19 C13,-20 16,-21 19,-21 C28,-21 35,-14 35,-5 C41,-4 45,1 45,7 C45,14 39,19 32,19 L-28,19 C-35,19 -41,15 -42,10 Z"
+            fill="#F1F5F9" stroke="#1E3A5F" stroke-width="1.8" stroke-linejoin="round"/>
+      <text x="0" y="2" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#1E3A5F">ISP</text>
+    </g>
+
+    <!-- Classic Modem / ONT Box -->
+    <g id="icon-modem">
+      <rect x="-32" y="-14" width="64" height="28" rx="3" fill="#FFFFFF" stroke="#1E3A5F" stroke-width="1.8"/>
+      <line x1="-22" y1="-14" x2="-22" y2="-25" stroke="#1E3A5F" stroke-width="1.8" stroke-linecap="round"/>
+      <circle cx="-19" cy="0" r="3" fill="#1E3A5F"/>
+      <circle cx="-9" cy="0" r="3" fill="#0F766E"/>
+      <circle cx="1" cy="0" r="3" fill="#64748B"/>
+      <rect x="12" y="-4" width="14" height="8" rx="1" fill="#E2E8F0" stroke="#475569" stroke-width="1"/>
+    </g>
+
+    <!-- Classic Cisco/Visio Router Symbol (Circle with 4 crossing arrows) -->
+    <g id="icon-router">
+      <circle cx="0" cy="0" r="22" fill="#E8F0F8" stroke="#1E3A5F" stroke-width="1.8"/>
+      <!-- Inward & outward arrows -->
+      <line x1="-13" y1="0" x2="-3" y2="0" stroke="#1E3A5F" stroke-width="1.7"/>
+      <polyline points="-7,-3.5 -3,0 -7,3.5" fill="none" stroke="#1E3A5F" stroke-width="1.6" stroke-linejoin="round"/>
+      <line x1="13" y1="0" x2="3" y2="0" stroke="#1E3A5F" stroke-width="1.7"/>
+      <polyline points="7,-3.5 3,0 7,3.5" fill="none" stroke="#1E3A5F" stroke-width="1.6" stroke-linejoin="round"/>
+      <line x1="0" y1="-4" x2="0" y2="-14" stroke="#1E3A5F" stroke-width="1.7"/>
+      <polyline points="-3.5,-10 0,-14 3.5,-10" fill="none" stroke="#1E3A5F" stroke-width="1.6" stroke-linejoin="round"/>
+      <line x1="0" y1="4" x2="0" y2="14" stroke="#1E3A5F" stroke-width="1.7"/>
+      <polyline points="-3.5,10 0,14 3.5,10" fill="none" stroke="#1E3A5F" stroke-width="1.6" stroke-linejoin="round"/>
+    </g>
+
+    <!-- VIP Router Symbol (Crimson accent for R2-TKA) -->
+    <g id="icon-router-vip">
+      <circle cx="0" cy="0" r="22" fill="#FEF2F2" stroke="#991B1B" stroke-width="2"/>
+      <line x1="-13" y1="0" x2="-3" y2="0" stroke="#991B1B" stroke-width="1.7"/>
+      <polyline points="-7,-3.5 -3,0 -7,3.5" fill="none" stroke="#991B1B" stroke-width="1.6" stroke-linejoin="round"/>
+      <line x1="13" y1="0" x2="3" y2="0" stroke="#991B1B" stroke-width="1.7"/>
+      <polyline points="7,-3.5 3,0 7,3.5" fill="none" stroke="#991B1B" stroke-width="1.6" stroke-linejoin="round"/>
+      <line x1="0" y1="-4" x2="0" y2="-14" stroke="#991B1B" stroke-width="1.7"/>
+      <polyline points="-3.5,-10 0,-14 3.5,-10" fill="none" stroke="#991B1B" stroke-width="1.6" stroke-linejoin="round"/>
+      <line x1="0" y1="4" x2="0" y2="14" stroke="#991B1B" stroke-width="1.7"/>
+      <polyline points="-3.5,10 0,14 3.5,10" fill="none" stroke="#991B1B" stroke-width="1.6" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Classic L2 Switch Symbol (Box with opposing horizontal arrows) -->
+    <g id="icon-switch">
+      <rect x="-32" y="-14" width="64" height="28" rx="2.5" fill="#E8F0F8" stroke="#1E3A5F" stroke-width="1.8"/>
+      <!-- Top right-pointing arrow -->
+      <line x1="-22" y1="-5" x2="18" y2="-5" stroke="#1E3A5F" stroke-width="1.6"/>
+      <polyline points="13,-8.5 19,-5 13,-1.5" fill="none" stroke="#1E3A5F" stroke-width="1.6" stroke-linejoin="round"/>
+      <!-- Bottom left-pointing arrow -->
+      <line x1="22" y1="5" x2="-18" y2="5" stroke="#1E3A5F" stroke-width="1.6"/>
+      <polyline points="-13,1.5 -19,5 -13,8.5" fill="none" stroke="#1E3A5F" stroke-width="1.6" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Classic Wireless Access Point Symbol -->
+    <g id="icon-ap">
+      <rect x="-22" y="-2" width="44" height="18" rx="2.5" fill="#FFFFFF" stroke="#1E3A5F" stroke-width="1.7"/>
+      <circle cx="-12" cy="7" r="2" fill="#1E3A5F"/>
+      <circle cx="-4" cy="7" r="2" fill="#64748B"/>
+      <line x1="0" y1="-2" x2="0" y2="-13" stroke="#1E3A5F" stroke-width="1.7"/>
+      <circle cx="0" cy="-14" r="2" fill="#1E3A5F"/>
+      <path d="M-8,-10 A10,10 0 0,1 -8,-18" fill="none" stroke="#1E3A5F" stroke-width="1.4" stroke-linecap="round"/>
+      <path d="M-13,-7 A16,16 0 0,1 -13,-21" fill="none" stroke="#475569" stroke-width="1.3" stroke-linecap="round"/>
+      <path d="M8,-10 A10,10 0 0,0 8,-18" fill="none" stroke="#1E3A5F" stroke-width="1.4" stroke-linecap="round"/>
+      <path d="M13,-7 A16,16 0 0,0 13,-21" fill="none" stroke="#475569" stroke-width="1.3" stroke-linecap="round"/>
+    </g>
+
+    <!-- Classic Desktop PC / Lab Workstation Symbol -->
+    <g id="icon-pc">
+      <rect x="-18" y="-17" width="36" height="24" rx="2" fill="#FFFFFF" stroke="#1E3A5F" stroke-width="1.7"/>
+      <rect x="-14" y="-13" width="28" height="16" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1"/>
+      <line x1="0" y1="7" x2="0" y2="13" stroke="#1E3A5F" stroke-width="2"/>
+      <line x1="-11" y1="13" x2="11" y2="13" stroke="#1E3A5F" stroke-width="2" stroke-linecap="round"/>
+    </g>
+
+    <!-- Classic Tower Server Symbol -->
+    <g id="icon-server">
+      <rect x="-14" y="-19" width="28" height="36" rx="2" fill="#F8FAFC" stroke="#991B1B" stroke-width="1.8"/>
+      <line x1="-9" y1="-11" x2="9" y2="-11" stroke="#991B1B" stroke-width="1.5"/>
+      <line x1="-9" y1="-5" x2="9" y2="-5" stroke="#991B1B" stroke-width="1.5"/>
+      <line x1="-9" y1="1" x2="9" y2="1" stroke="#94A3B8" stroke-width="1.3"/>
+      <circle cx="-6" cy="10" r="2" fill="#991B1B"/>
+      <circle cx="0" cy="10" r="2" fill="#64748B"/>
+    </g>
+
+  </defs>
+
+  <!-- Pure White Formal Canvas + Technical Drawing Frame -->
+  <rect x="0" y="0" width="1600" height="1140" fill="#FFFFFF"/>
+  <rect x="16" y="16" width="1568" height="1108" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+
+  <!-- ===================================================================== -->
+  <!-- FORMAL TITLE BLOCK (Engineering Schematic Header)                     -->
+  <!-- ===================================================================== -->
+  <rect x="16" y="16" width="1568" height="66" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.2"/>
+  <text x="36" y="44" class="sans doc-title">TOPOLOGI DISTRIBUSI JARINGAN 5-ROUTER (ZERO-COST ARCHITECTURE)</text>
+  <text x="36" y="65" class="sans doc-sub">SMK Informatika Pasundan — Optimalisasi Infrastruktur Jaringan &amp; Jalur Prioritas Ujian CBT TKA (84 PC)</text>
+
+  <!-- Right Metadata Block -->
+  <line x1="1150" y1="16" x2="1150" y2="82" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="1168" y="40" class="sans meta-lbl">ISP Uplink:</text>
+  <text x="1244" y="40" class="sans meta-val">Fibernet 100 Mbps Dedicated</text>
+  <text x="1168" y="62" class="sans meta-lbl">Router:</text>
+  <text x="1244" y="62" class="sans meta-val">5x MikroTik hAP lite (RB941-2nD)</text>
+
+  <!-- ===================================================================== -->
+  <!-- TIER 1: CORE INFRASTRUCTURE (ISP -> MODEM -> R1 -> CORE SWITCH)       -->
+  <!-- ===================================================================== -->
+
+  <!-- Horizontal Connectors (Tier 1) -->
+  <!-- Cloud -> Modem -->
+  <line x1="210" y1="162" x2="310" y2="162" stroke="#334155" stroke-width="1.8" marker-end="url(#arr-dark)"/>
+  <rect x="225" y="141" width="70" height="16" fill="#FFFFFF"/>
+  <text x="260" y="153" text-anchor="middle" class="sans edge-lbl">Fiber Optic</text>
+
+  <!-- Modem -> R1 -->
+  <line x1="510" y1="162" x2="618" y2="162" stroke="#334155" stroke-width="1.8" marker-end="url(#arr-dark)"/>
+  <rect x="524" y="141" width="80" height="16" fill="#FFFFFF"/>
+  <text x="564" y="153" text-anchor="middle" class="mono edge-lbl">ether1 (WAN)</text>
+
+  <!-- R1 -> Core Switch -->
+  <line x1="1018" y1="162" x2="1140" y2="162" stroke="#334155" stroke-width="2" marker-end="url(#arr-dark)"/>
+  <rect x="1032" y="139" width="94" height="17" fill="#FFFFFF"/>
+  <text x="1079" y="151" text-anchor="middle" class="mono edge-lbl">ether2 → P23</text>
+  <text x="1079" y="179" text-anchor="middle" class="mono edge-lbl">10.10.10.1/24</text>
+
+  <!-- 1. Internet ISP -->
+  <rect x="44" y="106" width="166" height="128" rx="3" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.2"/>
+  <use href="#icon-cloud" x="127" y="148"/>
+  <text x="127" y="188" text-anchor="middle" class="sans node-hdr">Internet ISP</text>
+  <text x="127" y="206" text-anchor="middle" class="sans node-txt">Fibernet 100 Mbps</text>
+  <text x="127" y="222" text-anchor="middle" class="sans node-txt">(Dedicated Link)</text>
+
+  <!-- 2. Modem ISP -->
+  <rect x="316" y="106" width="194" height="128" rx="3" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.2"/>
+  <use href="#icon-modem" x="413" y="146"/>
+  <text x="413" y="184" text-anchor="middle" class="sans node-hdr">Modem ISP (ONT)</text>
+  <text x="413" y="202" text-anchor="middle" class="mono node-ip">192.168.1.1 / IP Publik</text>
+  <text x="413" y="220" text-anchor="middle" class="sans node-txt">Port 2 → Kabel WAN R1</text>
+
+  <!-- 3. R1-CORE-ROUTER -->
+  <rect x="624" y="100" width="394" height="140" rx="3" fill="#FFFFFF" stroke="#1E3A5F" stroke-width="1.8"/>
+  <use href="#icon-router" x="668" y="156"/>
+  <line x1="708" y1="112" x2="708" y2="228" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="722" y="124" class="sans node-hdr">R1-CORE-ROUTER (Core &amp; NAT Pusat)</text>
+  <text x="722" y="145" class="mono node-ip">WAN  ether1 : DHCP Client / Static</text>
+  <text x="722" y="164" class="mono node-ip">LAN  ether2 : 10.10.10.1/24 (Backbone)</text>
+  <text x="722" y="183" class="mono node-txt">MGMT ether3 : 192.168.88.1/24</text>
+  <text x="722" y="202" class="sans node-txt">QoS: Queue Tree + Simple Queue + Dual-Mode</text>
+  <text x="722" y="221" class="mono node-txt">GNS3 Loopback Simulator: 8.8.8.8/32</text>
+
+  <!-- 4. GIGABIT CORE SWITCH -->
+  <rect x="1146" y="106" width="410" height="128" rx="3" fill="#FFFFFF" stroke="#1E3A5F" stroke-width="1.8"/>
+  <use href="#icon-switch" x="1202" y="166"/>
+  <line x1="1252" y1="118" x2="1252" y2="222" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="1266" y="132" class="sans node-hdr">GIGABIT CORE SWITCH</text>
+  <text x="1266" y="152" class="sans node-txt">TP-Link 16/24-Port Gigabit (Terminal Pusat)</text>
+  <text x="1266" y="174" class="mono node-ip">Subnet Backbone: 10.10.10.0/24</text>
+  <text x="1266" y="196" class="sans node-txt">Uplink: Port 23 (R1)  |  Distribusi: Port 1–9</text>
+  <text x="1266" y="216" class="sans node-txt">Non-VLAN (Segmentasi via Multi-Router)</text>
+
+  <!-- ===================================================================== -->
+  <!-- ORTHOGONAL BACKBONE DISTRIBUTION BUS                                  -->
+  <!-- ===================================================================== -->
+
+  <!-- Vertical drop from Core Switch (x=1351, y=234 -> y=276) -->
+  <line x1="1351" y1="234" x2="1351" y2="276" stroke="#334155" stroke-width="2.2"/>
+  <!-- Upper Horizontal Bus (y=276, x=492..1351) -->
+  <line x1="492" y1="276" x2="1351" y2="276" stroke="#334155" stroke-width="2.2"/>
+
+  <!-- Crisp inline label on bus -->
+  <rect x="658" y="266" width="230" height="19" fill="#FFFFFF"/>
+  <text x="773" y="280" text-anchor="middle" class="sans edge-lbl">Jalur Distribusi Backbone (10.10.10.0/24)</text>
+
+  <!-- Drops to Tier 2 Zones (continuous cable through dashed zone border to internal bus) -->
+  <line x1="492" y1="276" x2="492" y2="362" stroke="#334155" stroke-width="1.8"/>
+  <line x1="1274" y1="276" x2="1274" y2="362" stroke="#334155" stroke-width="1.8"/>
+
+  <!-- Clean Vertical Trunk through Open Gutter (x=964, y=276 -> y=566) -->
+  <circle cx="964" cy="276" r="4" fill="#334155"/>
+  <line x1="964" y1="276" x2="964" y2="566" stroke="#334155" stroke-width="2.2"/>
+  <circle cx="964" cy="566" r="4" fill="#334155"/>
+
+  <!-- Lower Horizontal Bus (y=566): Left Crimson VIP -> directly to R2-TKA-GATEWAY, Right Slate -> Bengkel internal bus -->
+  <line x1="964" y1="566" x2="418" y2="566" stroke="#B91C1C" stroke-width="2.4"/>
+  <line x1="418" y1="566" x2="418" y2="631" stroke="#B91C1C" stroke-width="2.4" marker-end="url(#arr-vip)"/>
+  <rect x="498" y="555" width="388" height="20" fill="#FFFFFF"/>
+  <text x="692" y="569" text-anchor="middle" class="sans edge-vip">Kabel 9 (VIP)  •  10.10.10.2/24  •  CIR 75 Mbps (Priority 1)</text>
+
+  <line x1="964" y1="566" x2="1192" y2="566" stroke="#334155" stroke-width="2"/>
+  <line x1="1192" y1="566" x2="1192" y2="646" stroke="#334155" stroke-width="2"/>
+  <rect x="984" y="555" width="186" height="20" fill="#FFFFFF"/>
+  <text x="1077" y="569" text-anchor="middle" class="sans edge-lbl">Kabel 4, 5, 6 (Routed Subnets)</text>
+
+  <!-- ===================================================================== -->
+  <!-- TIER 2 LEFT: ZONA RUANG GURU (x: 44..940, y: 328..536)                -->
+  <!-- ===================================================================== -->
+  <rect x="44" y="328" width="896" height="208" rx="3" fill="#FFFFFF" stroke="#64748B" stroke-width="1.3" stroke-dasharray="6 4"/>
+  <rect x="58" y="318" width="234" height="19" fill="#FFFFFF"/>
+  <text x="64" y="332" class="sans zone-hdr">ZONA RUANG GURU <tspan class="zone-sub">(Beban Tinggi)</tspan></text>
+  <rect x="696" y="318" width="230" height="19" fill="#FFFFFF"/>
+  <text x="920" y="332" text-anchor="end" class="sans zone-sub">DHCP Pool: 10.10.10.100–.200</text>
+
+  <!-- Internal branch bus -->
+  <line x1="492" y1="328" x2="492" y2="362" stroke="#334155" stroke-width="1.8"/>
+  <line x1="194" y1="362" x2="790" y2="362" stroke="#334155" stroke-width="1.6"/>
+  <line x1="194" y1="362" x2="194" y2="400" stroke="#334155" stroke-width="1.6" marker-end="url(#arr-dark)"/>
+  <line x1="492" y1="362" x2="492" y2="400" stroke="#334155" stroke-width="1.6" marker-end="url(#arr-dark)"/>
+  <line x1="790" y1="362" x2="790" y2="400" stroke="#334155" stroke-width="1.6" marker-end="url(#arr-dark)"/>
+
+  <rect x="164" y="368" width="60" height="15" fill="#FFFFFF"/>
+  <text x="194" y="380" text-anchor="middle" class="sans edge-lbl">Kabel 1</text>
+  <rect x="462" y="368" width="60" height="15" fill="#FFFFFF"/>
+  <text x="492" y="380" text-anchor="middle" class="sans edge-lbl">Kabel 2</text>
+  <rect x="760" y="368" width="60" height="15" fill="#FFFFFF"/>
+  <text x="790" y="380" text-anchor="middle" class="sans edge-lbl">Kabel 3</text>
+
+  <!-- AP Tenda 1 -->
+  <rect x="76" y="406" width="236" height="112" rx="3" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.2"/>
+  <use href="#icon-ap" x="194" y="438"/>
+  <text x="194" y="472" text-anchor="middle" class="sans node-hdr">AP Tenda 1</text>
+  <text x="194" y="490" text-anchor="middle" class="mono node-ip">IP: 10.10.10.11/24</text>
+  <text x="194" y="507" text-anchor="middle" class="sans node-txt">Channel 1  |  Mode Bridge AP</text>
+
+  <!-- AP Tenda 2 -->
+  <rect x="374" y="406" width="236" height="112" rx="3" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.2"/>
+  <use href="#icon-ap" x="492" y="438"/>
+  <text x="492" y="472" text-anchor="middle" class="sans node-hdr">AP Tenda 2</text>
+  <text x="492" y="490" text-anchor="middle" class="mono node-ip">IP: 10.10.10.12/24</text>
+  <text x="492" y="507" text-anchor="middle" class="sans node-txt">Channel 6  |  Mode Bridge AP</text>
+
+  <!-- AP Tenda 3 -->
+  <rect x="672" y="406" width="236" height="112" rx="3" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.2"/>
+  <use href="#icon-ap" x="790" y="438"/>
+  <text x="790" y="472" text-anchor="middle" class="sans node-hdr">AP Tenda 3</text>
+  <text x="790" y="490" text-anchor="middle" class="mono node-ip">IP: 10.10.10.13/24</text>
+  <text x="790" y="507" text-anchor="middle" class="sans node-txt">Channel 11  |  Mode Bridge AP</text>
+
+  <!-- ===================================================================== -->
+  <!-- TIER 2 RIGHT: ZONA ADMINISTRASI & SISWA (x: 988..1556, y: 328..536)   -->
+  <!-- ===================================================================== -->
+  <rect x="988" y="328" width="568" height="208" rx="3" fill="#FFFFFF" stroke="#64748B" stroke-width="1.3" stroke-dasharray="6 4"/>
+  <rect x="1002" y="318" width="218" height="19" fill="#FFFFFF"/>
+  <text x="1008" y="332" class="sans zone-hdr">ZONA ADMINISTRASI &amp; SISWA</text>
+  <rect x="1384" y="318" width="158" height="19" fill="#FFFFFF"/>
+  <text x="1536" y="332" text-anchor="end" class="sans zone-sub">Subnet: 10.10.10.0/24</text>
+
+  <!-- Internal branch bus -->
+  <line x1="1274" y1="328" x2="1274" y2="362" stroke="#334155" stroke-width="1.8"/>
+  <line x1="1136" y1="362" x2="1412" y2="362" stroke="#334155" stroke-width="1.6"/>
+  <line x1="1136" y1="362" x2="1136" y2="400" stroke="#334155" stroke-width="1.6" marker-end="url(#arr-dark)"/>
+  <line x1="1412" y1="362" x2="1412" y2="400" stroke="#334155" stroke-width="1.6" marker-end="url(#arr-dark)"/>
+
+  <rect x="1106" y="368" width="60" height="15" fill="#FFFFFF"/>
+  <text x="1136" y="380" text-anchor="middle" class="sans edge-lbl">Kabel 7</text>
+  <rect x="1382" y="368" width="60" height="15" fill="#FFFFFF"/>
+  <text x="1412" y="380" text-anchor="middle" class="sans edge-lbl">Kabel 8</text>
+
+  <!-- AP Ruang GR -->
+  <rect x="1018" y="406" width="236" height="112" rx="3" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.2"/>
+  <use href="#icon-ap" x="1136" y="438"/>
+  <text x="1136" y="472" text-anchor="middle" class="sans node-hdr">AP Ruang GR / TU</text>
+  <text x="1136" y="490" text-anchor="middle" class="mono node-ip">IP: 10.10.10.14/24</text>
+  <text x="1136" y="507" text-anchor="middle" class="sans node-txt">Kepsek / Admin  |  Bridge AP</text>
+
+  <!-- AP Lantai 2 -->
+  <rect x="1294" y="406" width="236" height="112" rx="3" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.2"/>
+  <use href="#icon-ap" x="1412" y="438"/>
+  <text x="1412" y="472" text-anchor="middle" class="sans node-hdr">AP Lantai 2</text>
+  <text x="1412" y="490" text-anchor="middle" class="mono node-ip">IP: 10.10.10.15/24</text>
+  <text x="1412" y="507" text-anchor="middle" class="sans node-txt">Selasar Siswa BYOD  |  Bridge</text>
+
+  <!-- ===================================================================== -->
+  <!-- TIER 3 LEFT: ZONA VVIP UJIAN TKA / CBT (x: 44..794, y: 610..1026)     -->
+  <!-- ===================================================================== -->
+  <rect x="44" y="610" width="750" height="416" rx="3" fill="#FFFFFF" stroke="#B91C1C" stroke-width="1.6" stroke-dasharray="6 4"/>
+  <rect x="58" y="600" width="318" height="19" fill="#FFFFFF"/>
+  <text x="64" y="614" class="sans zone-hdr" fill="#991B1B">ZONA PRIORITAS (VIP) — LAB UJIAN TKA</text>
+  <rect x="576" y="600" width="204" height="19" fill="#FFFFFF"/>
+  <text x="774" y="614" text-anchor="end" class="sans zone-sub">Dedicated Gateway • 84 PC CBT</text>
+  <!-- Re-draw VIP vertical entry line on top of zone border cleanly -->
+  <line x1="418" y1="566" x2="418" y2="631" stroke="#B91C1C" stroke-width="2.4" marker-end="url(#arr-vip)"/>
+
+  <!-- R2-TKA-GATEWAY Box -->
+  <rect x="92" y="636" width="652" height="118" rx="3" fill="#FFFFFF" stroke="#991B1B" stroke-width="1.8"/>
+  <use href="#icon-router-vip" x="138" y="695"/>
+  <line x1="178" y1="648" x2="178" y2="742" stroke="#FECACA" stroke-width="1"/>
+  <text x="194" y="660" class="sans vip-hdr">R2-TKA-GATEWAY  (MikroTik hAP lite — Dedicated 84 PC CBT)</text>
+  <text x="194" y="683" class="mono vip-ip">WAN  ether1 : 10.10.10.2/24</text>
+  <text x="458" y="683" class="mono node-ip">LAN ether2 (TJKT) : 192.168.20.1/24</text>
+  <text x="194" y="704" class="mono node-ip">LAN  ether3 (MP) : 192.168.21.1/24</text>
+  <text x="458" y="704" class="mono node-ip">LAN ether4 (Prkt) : 192.168.22.1/24</text>
+  <line x1="194" y1="718" x2="726" y2="718" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="194" y="737" class="sans node-txt">Kebijakan QoS: Lightweight Mangle + PCQ Fairness (2M/1M)  •  DHCP Lease Time: 3 Hari</text>
+
+  <!-- Arrow R2 -> Switch TKA -->
+  <line x1="418" y1="754" x2="418" y2="796" stroke="#B91C1C" stroke-width="2" marker-end="url(#arr-vip)"/>
+  <rect x="350" y="764" width="136" height="17" fill="#FFFFFF"/>
+  <text x="418" y="777" text-anchor="middle" class="sans edge-lbl">Trunk / Uplink LAN</text>
+
+  <!-- Switch Utama Gigabit Lab TKA -->
+  <rect x="166" y="802" width="504" height="58" rx="3" fill="#F8FAFC" stroke="#1E3A5F" stroke-width="1.5"/>
+  <use href="#icon-switch" x="218" y="831"/>
+  <text x="268" y="827" class="sans node-hdr">Switch Utama Gigabit Lab TKA</text>
+  <text x="268" y="846" class="sans node-txt">Cascade Switch 16-Port Gigabit (Distribusi Lab TJKT, Lab MP &amp; Proktor)</text>
+
+  <!-- Branches from SW_TKA to 3 Endpoints -->
+  <line x1="418" y1="860" x2="418" y2="882" stroke="#334155" stroke-width="1.6"/>
+  <line x1="176" y1="882" x2="660" y2="882" stroke="#334155" stroke-width="1.6"/>
+  <line x1="176" y1="882" x2="176" y2="902" stroke="#334155" stroke-width="1.6" marker-end="url(#arr-dark)"/>
+  <line x1="418" y1="882" x2="418" y2="902" stroke="#334155" stroke-width="1.6" marker-end="url(#arr-dark)"/>
+  <line x1="660" y1="882" x2="660" y2="902" stroke="#B91C1C" stroke-width="1.8" marker-end="url(#arr-vip)"/>
+
+  <!-- 42 PC Lab TJKT -->
+  <rect x="66" y="908" width="220" height="102" rx="3" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.2"/>
+  <use href="#icon-pc" x="176" y="936"/>
+  <text x="176" y="968" text-anchor="middle" class="sans node-hdr">42 PC Lab TJKT</text>
+  <text x="176" y="985" text-anchor="middle" class="mono node-ip">192.168.20.10 – .60</text>
+  <text x="176" y="1001" text-anchor="middle" class="sans node-txt">PCQ 2M/1M  |  Lease 3 Hari</text>
+
+  <!-- 40 PC Lab MP -->
+  <rect x="308" y="908" width="220" height="102" rx="3" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.2"/>
+  <use href="#icon-pc" x="418" y="936"/>
+  <text x="418" y="968" text-anchor="middle" class="sans node-hdr">40 PC Lab MP</text>
+  <text x="418" y="985" text-anchor="middle" class="mono node-ip">192.168.21.10 – .60</text>
+  <text x="418" y="1001" text-anchor="middle" class="sans node-txt">PCQ 2M/1M  |  Lease 3 Hari</text>
+
+  <!-- Server Proktor -->
+  <rect x="550" y="908" width="220" height="102" rx="3" fill="#FFFFFF" stroke="#991B1B" stroke-width="1.4"/>
+  <use href="#icon-server" x="660" y="936"/>
+  <text x="660" y="968" text-anchor="middle" class="sans vip-hdr">Server Proktor</text>
+  <text x="660" y="985" text-anchor="middle" class="mono vip-ip">192.168.22.10 – .20</text>
+  <text x="660" y="1001" text-anchor="middle" class="sans node-txt">Priority 1  |  CIR 10 Mbps</text>
+
+  <!-- ===================================================================== -->
+  <!-- TIER 3 RIGHT: ZONA BENGKEL JURUSAN (x: 824..1556, y: 610..1026)       -->
+  <!-- ===================================================================== -->
+  <rect x="824" y="610" width="732" height="416" rx="3" fill="#FFFFFF" stroke="#64748B" stroke-width="1.3" stroke-dasharray="6 4"/>
+  <rect x="838" y="600" width="210" height="19" fill="#FFFFFF"/>
+  <text x="844" y="614" class="sans zone-hdr">ZONA BENGKEL JURUSAN</text>
+  <rect x="1282" y="600" width="260" height="19" fill="#FFFFFF"/>
+  <text x="1536" y="614" text-anchor="end" class="sans zone-sub">Pemisahan Beban Praktik • 3 Router Idle</text>
+
+  <!-- Internal branch bus (continuous from trunk at x=1192) -->
+  <line x1="1192" y1="600" x2="1192" y2="646" stroke="#334155" stroke-width="2"/>
+  <line x1="958" y1="646" x2="1426" y2="646" stroke="#334155" stroke-width="1.6"/>
+  <line x1="958" y1="646" x2="958" y2="684" stroke="#334155" stroke-width="1.6" marker-end="url(#arr-dark)"/>
+  <line x1="1192" y1="646" x2="1192" y2="684" stroke="#334155" stroke-width="1.6" marker-end="url(#arr-dark)"/>
+  <line x1="1426" y1="646" x2="1426" y2="684" stroke="#334155" stroke-width="1.6" marker-end="url(#arr-dark)"/>
+
+  <rect x="928" y="652" width="60" height="15" fill="#FFFFFF"/>
+  <text x="958" y="664" text-anchor="middle" class="sans edge-lbl">Kabel 4</text>
+  <rect x="1162" y="652" width="60" height="15" fill="#FFFFFF"/>
+  <text x="1192" y="664" text-anchor="middle" class="sans edge-lbl">Kabel 5</text>
+  <rect x="1396" y="652" width="60" height="15" fill="#FFFFFF"/>
+  <text x="1426" y="664" text-anchor="middle" class="sans edge-lbl">Kabel 6</text>
+
+  <!-- R3-BENGKEL-TKJ -->
+  <rect x="850" y="690" width="216" height="148" rx="3" fill="#FFFFFF" stroke="#1E3A5F" stroke-width="1.5"/>
+  <use href="#icon-router" x="958" y="726"/>
+  <text x="958" y="766" text-anchor="middle" class="sans node-hdr">R3-BENGKEL-TKJ</text>
+  <text x="958" y="786" text-anchor="middle" class="mono node-ip">WAN: 10.10.10.3/24</text>
+  <text x="958" y="804" text-anchor="middle" class="mono node-ip">LAN: 192.168.30.1/24</text>
+  <text x="958" y="824" text-anchor="middle" class="sans node-txt">Limit Simple Queue: 15M</text>
+
+  <line x1="958" y1="838" x2="958" y2="892" stroke="#334155" stroke-width="1.6" marker-end="url(#arr-dark)"/>
+  <rect x="932" y="854" width="52" height="16" fill="#FFFFFF"/>
+  <text x="958" y="866" text-anchor="middle" class="mono edge-lbl">ether2</text>
+
+  <rect x="850" y="898" width="216" height="112" rx="3" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.2"/>
+  <use href="#icon-switch" x="958" y="928"/>
+  <text x="958" y="962" text-anchor="middle" class="sans node-hdr">Switch Lab TKJ</text>
+  <text x="958" y="980" text-anchor="middle" class="mono node-ip">192.168.30.10 – .50</text>
+  <text x="958" y="998" text-anchor="middle" class="sans node-txt">Praktik Jaringan TKJ</text>
+
+  <!-- R4-BENGKEL-TBSM -->
+  <rect x="1084" y="690" width="216" height="148" rx="3" fill="#FFFFFF" stroke="#1E3A5F" stroke-width="1.5"/>
+  <use href="#icon-router" x="1192" y="726"/>
+  <text x="1192" y="766" text-anchor="middle" class="sans node-hdr">R4-BENGKEL-TBSM</text>
+  <text x="1192" y="786" text-anchor="middle" class="mono node-ip">WAN: 10.10.10.4/24</text>
+  <text x="1192" y="804" text-anchor="middle" class="mono node-ip">LAN: 192.168.40.1/24</text>
+  <text x="1192" y="824" text-anchor="middle" class="sans node-txt">Limit Simple Queue: 10M</text>
+
+  <line x1="1192" y1="838" x2="1192" y2="892" stroke="#334155" stroke-width="1.6" marker-end="url(#arr-dark)"/>
+  <rect x="1166" y="854" width="52" height="16" fill="#FFFFFF"/>
+  <text x="1192" y="866" text-anchor="middle" class="mono edge-lbl">ether2</text>
+
+  <rect x="1084" y="898" width="216" height="112" rx="3" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.2"/>
+  <use href="#icon-switch" x="1192" y="928"/>
+  <text x="1192" y="962" text-anchor="middle" class="sans node-hdr">Switch Lab TBSM</text>
+  <text x="1192" y="980" text-anchor="middle" class="mono node-ip">192.168.40.10 – .50</text>
+  <text x="1192" y="998" text-anchor="middle" class="sans node-txt">Admin &amp; Praktik TBSM</text>
+
+  <!-- R5-BENGKEL-MP -->
+  <rect x="1318" y="690" width="216" height="148" rx="3" fill="#FFFFFF" stroke="#1E3A5F" stroke-width="1.5"/>
+  <use href="#icon-router" x="1426" y="726"/>
+  <text x="1426" y="766" text-anchor="middle" class="sans node-hdr">R5-BENGKEL-MP</text>
+  <text x="1426" y="786" text-anchor="middle" class="mono node-ip">WAN: 10.10.10.5/24</text>
+  <text x="1426" y="804" text-anchor="middle" class="mono node-ip">LAN: 192.168.50.1/24</text>
+  <text x="1426" y="824" text-anchor="middle" class="sans node-txt">Limit Simple Queue: 15M</text>
+
+  <line x1="1426" y1="838" x2="1426" y2="892" stroke="#334155" stroke-width="1.6" marker-end="url(#arr-dark)"/>
+  <rect x="1400" y="854" width="52" height="16" fill="#FFFFFF"/>
+  <text x="1426" y="866" text-anchor="middle" class="mono edge-lbl">ether2</text>
+
+  <rect x="1318" y="898" width="216" height="112" rx="3" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.2"/>
+  <use href="#icon-switch" x="1426" y="928"/>
+  <text x="1426" y="962" text-anchor="middle" class="sans node-hdr">Switch Lab MP</text>
+  <text x="1426" y="980" text-anchor="middle" class="mono node-ip">192.168.50.10 – .50</text>
+  <text x="1426" y="998" text-anchor="middle" class="sans node-txt">Praktik Lab MP</text>
+
+  <!-- ===================================================================== -->
+  <!-- BOTTOM FORMAL LEGEND & DUAL-MODE QoS TABLE                            -->
+  <!-- ===================================================================== -->
+  <rect x="44" y="1044" width="1512" height="64" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.2"/>
+  <line x1="650" y1="1044" x2="650" y2="1108" stroke="#94A3B8" stroke-width="1.2"/>
+
+  <!-- Left: Symbol & Line Legend -->
+  <text x="62" y="1064" class="sans tbl-hdr">LEGENDA:</text>
+  <line x1="142" y1="1060" x2="180" y2="1060" stroke="#334155" stroke-width="2"/>
+  <text x="188" y="1064" class="sans tbl-txt">Kabel UTP / Ethernet Standar</text>
+
+  <line x1="372" y1="1060" x2="410" y2="1060" stroke="#B91C1C" stroke-width="2.4"/>
+  <text x="418" y="1064" class="sans tbl-txt">Jalur Prioritas VIP Ujian TKA</text>
+
+  <circle cx="152" cy="1088" r="7" fill="#E8F0F8" stroke="#1E3A5F" stroke-width="1.4"/>
+  <text x="166" y="1092" class="sans tbl-txt">Router MikroTik</text>
+
+  <rect x="276" y="1082" width="18" height="12" rx="1.5" fill="#E8F0F8" stroke="#1E3A5F" stroke-width="1.4"/>
+  <text x="302" y="1092" class="sans tbl-txt">Switch Gigabit</text>
+
+  <rect x="404" y="1083" width="16" height="10" rx="1.5" fill="#FFFFFF" stroke="#1E3A5F" stroke-width="1.4"/>
+  <line x1="412" y1="1083" x2="412" y2="1077" stroke="#1E3A5F" stroke-width="1.4"/>
+  <text x="428" y="1092" class="sans tbl-txt">Access Point (Bridge)</text>
+
+  <line x1="560" y1="1088" x2="594" y2="1088" stroke="#64748B" stroke-width="1.3" stroke-dasharray="5 3"/>
+  <text x="602" y="1092" class="sans tbl-txt">Zona</text>
+
+  <!-- Right: Dual-Mode QoS Profile -->
+  <text x="670" y="1066" class="sans tbl-hdr" fill="#991B1B">Mode Ujian TKA (Script 1):</text>
+  <text x="846" y="1066" class="sans tbl-txt">VIP TKA 75–90 Mbps (Priority 1)  |  Ruang Guru 10–30 Mbps  |  Bengkel 5–15 Mbps</text>
+
+  <text x="670" y="1092" class="sans tbl-hdr" fill="#1E3A5F">Mode Harian (Script 2):</text>
+  <text x="846" y="1092" class="sans tbl-txt">Ruang Guru 50 Mbps  |  Bengkel 40 Mbps  |  Lab TKA 25 Mbps (PCQ Fairness)</text>
+</svg>
